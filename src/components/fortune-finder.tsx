@@ -70,6 +70,15 @@ export default function FortuneFinder({
           출생연도를 골라줘
         </p>
       )}
+      {/* 출생연도 페이지(48~20년생). born-year.ts 는 사주 모듈을 끌고 와서 경로를 직접 쓴다 */}
+      {t && info && info.year >= 1948 && info.year <= 2020 && (
+        <Link
+          href={`/fortune/${year}/born/${info.year}`}
+          className="block rounded-2xl border-2 border-primary py-3 text-center text-sm font-bold text-primary"
+        >
+          {info.year}년생 {year}년 운세 자세히 (나이·납음까지) →
+        </Link>
+      )}
       <p className="text-[11px] leading-relaxed text-foreground/45">
         1~2월생은 설날(민속)이나 입춘(명리) 전에 태어났다면 전년도 띠야.
       </p>

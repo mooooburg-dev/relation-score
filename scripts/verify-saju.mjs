@@ -15,6 +15,7 @@
 import * as S from "../src/lib/saju.ts";
 import * as Z from "../src/lib/zodiac-fortune.ts";
 import * as L from "../src/lib/lunar.ts";
+import * as B from "../src/lib/born-year.ts";
 
 let fail = 0;
 function check(name, got, want) {
@@ -147,6 +148,15 @@ for (let y = 1930; y <= 2050; y++) {
   }
 }
 check(`음력 초하루 = 합삭 날짜 (${months}개월)`, offDays, []);
+
+// ---- 출생연도 납음 ----
+check(
+  "납음 1984·1990·2027·1988·2000·1999·2024·1966·1970",
+  [1984, 1990, 2027, 1988, 2000, 1999, 2024, 1966, 1970].map((y) => B.nayinOf(y).name),
+  ["해중금", "노방토", "천하수", "대림목", "백랍금", "성두토", "복등화", "천하수", "차천금"],
+);
+const b90 = B.bornYearInfo(1990, 2027);
+check("1990년생 2027: 경오년 흰 말띠 백말띠 만37 정관", [b90.ganji, b90.colorTti, b90.colorTtiHanja, b90.age, b90.stemGod], ["경오년", "흰 말띠", "백말띠", 37, "정관"]);
 
 console.log(fail ? `\n❌ ${fail}건 실패` : "\n✅ 전부 통과");
 process.exit(fail ? 1 : 0);
