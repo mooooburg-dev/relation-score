@@ -16,6 +16,8 @@ import { TTI_INDEX_PATH, ttiPairPath, ttiTypePath } from "@/lib/tti";
 import { getAllTtiPairs, getAllTtiTypes } from "@/lib/tti-content";
 import { FORTUNE_YEARS, fortuneIndexPath, fortunePath } from "@/lib/fortune";
 import { getFortuneTtis } from "@/lib/fortune-content";
+import { bornIndexPath, bornYearPath } from "@/lib/born-year";
+import { getBornYears } from "@/lib/born-content";
 import { ZODIAC_INDEX_PATH, zodiacPairPath, zodiacTypePath } from "@/lib/zodiac";
 import { getAllZodiacPairs, getAllZodiacTypes } from "@/lib/zodiac-content";
 import { SAJU_PATH, sajuStemPath } from "@/lib/saju";
@@ -137,6 +139,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: lastmodFor(fortunePath(y, t)),
         changeFrequency: "weekly" as const,
         priority: 0.8,
+      })),
+      ...(getBornYears(y).length
+        ? [
+            {
+              url: `${SITE_URL}${bornIndexPath(y)}`,
+              lastModified: lastmodFor(bornIndexPath(y)),
+              changeFrequency: "weekly" as const,
+              priority: 0.8,
+            },
+          ]
+        : []),
+      ...getBornYears(y).map((b) => ({
+        url: `${SITE_URL}${bornYearPath(y, b)}`,
+        lastModified: lastmodFor(bornYearPath(y, b)),
+        changeFrequency: "weekly" as const,
+        priority: 0.7,
       })),
     ];
   });

@@ -13,6 +13,8 @@ import { TTI_INDEX_PATH, ttiInfo, ttiName, ttiPairPath, ttiScoreLabel, ttiTypePa
 import { getAllTtiPairs, getAllTtiTypes } from "@/lib/tti-content";
 import { FORTUNE_YEARS, fortuneIndexPath, fortuneLabel, fortunePath, yearLabel } from "@/lib/fortune";
 import { getFortune, getFortuneTtis } from "@/lib/fortune-content";
+import { bornIndexPath, bornYearPath } from "@/lib/born-year";
+import { getBorn, getBornYears } from "@/lib/born-content";
 import { ZODIAC_INDEX_PATH, zodiacName, zodiacPairPath, zodiacScoreLabel, zodiacTypePath } from "@/lib/zodiac";
 import { getAllZodiacPairs, getAllZodiacTypes } from "@/lib/zodiac-content";
 import { EVENTS, daysUntil, eventPath, nextOccurrence } from "@/lib/events";
@@ -114,6 +116,27 @@ function feedItems(): FeedItem[] {
     }),
   ];
 
+  // 출생연도별 신년운세 — 새로 열어 색인이 얇다. 신년 묶음 바로 뒤
+  const born: FeedItem[] = FORTUNE_YEARS.flatMap((y) => {
+    const years = getBornYears(y);
+    if (!years.length) return [];
+    return [
+      {
+        title: `${y} 출생연도별 운세 - 48년생부터 20년생까지`,
+        path: bornIndexPath(y),
+        description: `${y}년 신년운세를 출생연도별로. 띠·나이·납음오행과 점수, 좋은 달까지.`,
+      },
+      ...years.map((b) => {
+        const f = getBorn(y, b)!;
+        return {
+          title: `${b}년생 ${y}년 운세 - ${f.colorTti}, 만 ${f.age}세 신년운세 ${f.score}점`,
+          path: bornYearPath(y, b),
+          description: summarize(`${f.headline} ${f.summary}`),
+        };
+      }),
+    ];
+  });
+
   // 다가오는 시즌 이벤트가 가장 앞 (가까운 순)
   const events: FeedItem[] = [...EVENTS]
     .sort((a, b) => daysUntil(a) - daysUntil(b))
@@ -213,6 +236,7 @@ function feedItems(): FeedItem[] {
 
   return [
     ...newYear,
+    ...born,
     ...events,
     ...fortunes,
     ...zodiacPairs,

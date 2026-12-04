@@ -29,6 +29,8 @@ import {
 } from "@/lib/fortune";
 import { getFortuneTtis } from "@/lib/fortune-content";
 import { SAJU_PATH, jeolTimes, kstTimeLabel } from "@/lib/saju";
+import { bornIndexPath } from "@/lib/born-year";
+import { getBornYears } from "@/lib/born-content";
 import { zodiacFortuneIndexPath, isZodiacFortuneYear } from "@/lib/zodiac-fortune";
 
 // 본문이 있는 해만 만든다. 없는 해는 404
@@ -227,6 +229,12 @@ export default async function FortuneIndexPage({ params }: { params: Promise<Par
             <span className="block text-sm font-extrabold">{year} 신년 사주</span>
             <span className="block text-[11px] text-foreground/50">생년월일시 · 만세력 무료</span>
           </Link>
+          {getBornYears(year).length > 0 && (
+            <Link href={bornIndexPath(year)} className="col-span-2 rounded-2xl bg-background p-3 text-center hover:text-primary">
+              <span className="block text-sm font-extrabold">🎂 {year} 출생연도별 운세</span>
+              <span className="block text-[11px] text-foreground/50">48년생 ~ 20년생 · 나이·납음까지</span>
+            </Link>
+          )}
           {isZodiacFortuneYear(year) && (
             <Link href={zodiacFortuneIndexPath(year)} className="rounded-2xl bg-background p-3 text-center hover:text-primary">
               <span className="block text-2xl" aria-hidden>

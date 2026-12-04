@@ -19,6 +19,8 @@ import { TtiFactors, TtiGiftCard } from "@/components/tti";
 import { FortuneDisclaimer, FortuneGrid } from "@/components/fortune";
 import { todayTtiPath } from "@/lib/daily";
 import { SAJU_PATH } from "@/lib/saju";
+import { bornYearPath } from "@/lib/born-year";
+import { getBorn } from "@/lib/born-content";
 import { SITE_URL } from "@/lib/site";
 import { lastmodFor } from "@/lib/lastmod";
 import {
@@ -277,12 +279,23 @@ export default async function FortunePage({ params }: { params: Promise<Params> 
             return (
               <li key={b.year}>
                 <h3 className="text-sm font-extrabold">
-                  {b.year}년생 {name}
+                  {getBorn(year, b.year) ? (
+                    <Link href={bornYearPath(year, b.year)} className="hover:text-primary">
+                      {b.year}년생 {name}
+                    </Link>
+                  ) : (
+                    `${b.year}년생 ${name}`
+                  )}
                   <span className="ml-1 text-xs font-semibold text-foreground/45">
                     {yi.ganji} · {shortYear(b.year)}
                   </span>
                 </h3>
                 <p className="mt-0.5 text-sm leading-relaxed text-foreground/75">{b.text}</p>
+                {getBorn(year, b.year) && (
+                  <Link href={bornYearPath(year, b.year)} className="mt-1 inline-block text-xs font-bold text-primary underline underline-offset-2">
+                    {shortYear(b.year)} {year}년 운세 자세히 →
+                  </Link>
+                )}
               </li>
             );
           })}
