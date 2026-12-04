@@ -120,6 +120,7 @@ export default async function EventPage({ params }: { params: Promise<Params> })
       </Card>
 
       <SymbolGiftCard
+        title={`${ev.name}, 뭐 선물하지?`}
         lead={ev.giftLead}
         sets={[{ key: ev.slug, emoji: ev.emoji, name: `${ev.name} 선물`, items: gifts, query: { f: "event", ev: ev.slug } }]}
       />
