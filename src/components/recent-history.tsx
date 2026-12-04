@@ -9,6 +9,7 @@ const KIND_EMOJI: Record<HistoryItem["kind"], string> = {
   birthday: "🎂",
   mbti: "🔮",
   anniversary: "💑",
+  saju: "🧧",
 };
 
 /** 최근 본 궁합 (이 브라우저에만 저장). 기록이 없으면 아무것도 그리지 않는다 */

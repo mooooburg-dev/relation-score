@@ -16,6 +16,10 @@ import { getFortune, getFortuneTtis } from "@/lib/fortune-content";
 import { ZODIAC_INDEX_PATH, zodiacName, zodiacPairPath, zodiacScoreLabel, zodiacTypePath } from "@/lib/zodiac";
 import { getAllZodiacPairs, getAllZodiacTypes } from "@/lib/zodiac-content";
 import { EVENTS, daysUntil, eventPath, nextOccurrence } from "@/lib/events";
+import { SAJU_PATH, SAJU_YEAR, pillarName, sajuScoreLabel, sajuStemPath, stemName, yearPillar } from "@/lib/saju";
+import { SAJU_YEARS, getSajuStem, getSajuStems } from "@/lib/saju-content";
+import { ZODIAC_FORTUNE_YEARS, zodiacFortuneIndexPath, zodiacFortunePath } from "@/lib/zodiac-fortune";
+import { getZodiacFortune, getZodiacFortuneSigns } from "@/lib/zodiac-fortune-content";
 
 // 정적 데이터로만 만드는 피드라 빌드 시 한 번 생성한다.
 // (Route Handler 는 Next 16 기준 기본 비캐시)
@@ -71,6 +75,44 @@ function feedItems(): FeedItem[] {
       }),
     ];
   });
+
+  // 새로 연 신년 사주·별자리 신년운세 — 색인이 가장 얇고 시즌(12~2월)이라 맨 앞에 둔다
+  const newYear: FeedItem[] = [
+    {
+      title: `무료 사주 - ${SAJU_YEAR} 신년 사주 풀이, 만세력으로 보는 내 사주팔자`,
+      path: SAJU_PATH,
+      description: `생년월일시로 만세력 사주팔자와 일간·오행 분포, ${SAJU_YEAR}년 ${pillarName(yearPillar(SAJU_YEAR))}년 신년 사주 점수와 월별 흐름을 무료로.`,
+    },
+    ...SAJU_YEARS.flatMap((y) =>
+      getSajuStems(y).map((st) => {
+        const f = getSajuStem(y, st)!;
+        return {
+          title: `${y} ${stemName(st)} 일간 운세 - ${f.god}운, 신년 사주 ${f.score}점 ${sajuScoreLabel(f.score)}`,
+          path: sajuStemPath(y, st),
+          description: summarize(`${f.headline} ${f.summary}`),
+        };
+      }),
+    ),
+    ...ZODIAC_FORTUNE_YEARS.flatMap((y) => {
+      const signs = getZodiacFortuneSigns(y);
+      if (!signs.length) return [];
+      return [
+        {
+          title: `${y} 별자리 운세 - 12별자리 신년운세 순위`,
+          path: zodiacFortuneIndexPath(y),
+          description: `${y}년 목성·토성이 지나는 자리로 본 12별자리 신년운세 순위와 분야별·상하반기 흐름.`,
+        },
+        ...signs.map((z) => {
+          const f = getZodiacFortune(y, z)!;
+          return {
+            title: `${y} ${zodiacName(z)} 운세 - 별자리 신년운세 ${f.score}점`,
+            path: zodiacFortunePath(y, z),
+            description: summarize(`${f.headline} ${f.summary}`),
+          };
+        }),
+      ];
+    }),
+  ];
 
   // 다가오는 시즌 이벤트가 가장 앞 (가까운 순)
   const events: FeedItem[] = [...EVENTS]
@@ -170,6 +212,7 @@ function feedItems(): FeedItem[] {
   ];
 
   return [
+    ...newYear,
     ...events,
     ...fortunes,
     ...zodiacPairs,

@@ -11,20 +11,21 @@ import { BarList, ColumnChart, Empty, Panel, Stat } from "../ui";
 export default async function AdminToolsPage() {
   if (!(await verifyAdmin())) return null;
 
-  const [views, nameOut, birthdayOut, annivOut] = await Promise.all([
+  const [views, nameOut, birthdayOut, annivOut, sajuOut] = await Promise.all([
     getToolViewStats(),
     getOutboundStats({ vertical: "name" }),
     getOutboundStats({ vertical: "birthday" }),
     getOutboundStats({ vertical: "anniversary" }),
+    getOutboundStats({ vertical: "saju" }),
   ]);
 
   return (
     <div className="flex flex-col gap-4">
-      <h1 className="text-xl font-bold">이름·생일 궁합 · 기념일 계산기</h1>
+      <h1 className="text-xl font-bold">이름·생일 궁합 · 기념일 계산기 · 신년 사주</h1>
 
       <h2 className="mt-2 text-lg font-bold">공유 결과 조회</h2>
       <p className="-mt-2 text-xs text-foreground/50">
-        /name/r · /birthday/r 링크가 열린 횟수 (운영자·봇 제외). 이름·생일은 저장하지 않는다.
+        /name/r · /birthday/r · /anniversary/r · /saju/r 링크가 열린 횟수 (운영자·봇 제외). 이름·생일은 저장하지 않는다.
       </p>
       {views.error ? (
         <Notice>기록 테이블을 읽지 못했어 (20261011-tool-views.sql). {views.error}</Notice>
@@ -51,6 +52,7 @@ export default async function AdminToolsPage() {
           { title: "💘 이름 궁합", s: nameOut },
           { title: "🎂 생일 궁합", s: birthdayOut },
           { title: "💑 커플 기념일", s: annivOut },
+          { title: "🧧 신년 사주", s: sajuOut },
         ].map(({ title, s }) => (
           <Panel key={title} title={title} hint={s.error ? "" : `누적 ${s.total} · 7일 ${s.last7}`}>
             {s.error ? (
@@ -66,7 +68,8 @@ export default async function AdminToolsPage() {
 
       <p className="text-center text-[11px] text-foreground/35">
         <Link href="/name" className="hover:text-primary">/name 열기</Link> ·{" "}
-        <Link href="/birthday" className="hover:text-primary">/birthday 열기</Link>
+        <Link href="/birthday" className="hover:text-primary">/birthday 열기</Link> ·{" "}
+        <Link href="/saju" className="hover:text-primary">/saju 열기</Link>
       </p>
     </div>
   );

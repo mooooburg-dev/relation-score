@@ -118,7 +118,7 @@ export function touchStreak(): Streak {
 // ---- 최근 본 궁합 ----
 
 export interface HistoryItem {
-  kind: "name" | "birthday" | "mbti" | "anniversary";
+  kind: "name" | "birthday" | "mbti" | "anniversary" | "saju";
   label: string;
   path: string;
   at: number;

@@ -18,6 +18,10 @@ import { FORTUNE_YEARS, fortuneIndexPath, fortunePath } from "@/lib/fortune";
 import { getFortuneTtis } from "@/lib/fortune-content";
 import { ZODIAC_INDEX_PATH, zodiacPairPath, zodiacTypePath } from "@/lib/zodiac";
 import { getAllZodiacPairs, getAllZodiacTypes } from "@/lib/zodiac-content";
+import { SAJU_PATH, sajuStemPath } from "@/lib/saju";
+import { SAJU_YEARS, getSajuStems } from "@/lib/saju-content";
+import { ZODIAC_FORTUNE_YEARS, zodiacFortuneIndexPath, zodiacFortunePath } from "@/lib/zodiac-fortune";
+import { getZodiacFortuneSigns } from "@/lib/zodiac-fortune-content";
 
 // 오늘의 운세 lastModified 가 매일 바뀌어야 해서 sitemap 도 1시간마다 다시 만든다
 export const revalidate = 3600;
@@ -136,6 +140,41 @@ export default function sitemap(): MetadataRoute.Sitemap {
       })),
     ];
   });
+  // 신년 사주(계산기 + 일간별)와 별자리 신년운세도 시즌 검색이라 weekly
+  const saju: MetadataRoute.Sitemap = [
+    {
+      url: `${SITE_URL}${SAJU_PATH}`,
+      lastModified: lastmodFor(SAJU_PATH),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    ...SAJU_YEARS.flatMap((y) =>
+      getSajuStems(y).map((s) => ({
+        url: `${SITE_URL}${sajuStemPath(y, s)}`,
+        lastModified: lastmodFor(sajuStemPath(y, s)),
+        changeFrequency: "weekly" as const,
+        priority: 0.8,
+      })),
+    ),
+  ];
+  const zodiacFortunes: MetadataRoute.Sitemap = ZODIAC_FORTUNE_YEARS.flatMap((y) => {
+    const signs = getZodiacFortuneSigns(y);
+    if (!signs.length) return [];
+    return [
+      {
+        url: `${SITE_URL}${zodiacFortuneIndexPath(y)}`,
+        lastModified: lastmodFor(zodiacFortuneIndexPath(y)),
+        changeFrequency: "weekly" as const,
+        priority: 0.9,
+      },
+      ...signs.map((z) => ({
+        url: `${SITE_URL}${zodiacFortunePath(y, z)}`,
+        lastModified: lastmodFor(zodiacFortunePath(y, z)),
+        changeFrequency: "weekly" as const,
+        priority: 0.8,
+      })),
+    ];
+  });
   const zodiacs: MetadataRoute.Sitemap = getAllZodiacTypes().length
     ? [
         {
@@ -169,6 +208,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...daily,
     ...events,
     ...fortunes,
+    ...saju,
+    ...zodiacFortunes,
     ...types,
     ...gifts,
     ...pairs,

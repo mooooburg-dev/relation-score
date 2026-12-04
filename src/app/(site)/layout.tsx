@@ -139,6 +139,14 @@ export default function SiteLayout({
               {LATEST_FORTUNE_YEAR} 띠별 운세
             </Link>
             {" · "}
+            <Link href="/saju" className="hover:text-primary">
+              {LATEST_FORTUNE_YEAR} 신년 사주
+            </Link>
+            {" · "}
+            <Link href={`/fortune/${LATEST_FORTUNE_YEAR}/zodiac`} className="hover:text-primary">
+              {LATEST_FORTUNE_YEAR} 별자리 운세
+            </Link>
+            {" · "}
             <Link href="/today" className="hover:text-primary">
               오늘의 운세
             </Link>
@@ -193,7 +201,7 @@ export default function SiteLayout({
         <p>
           <strong>몇점이야?</strong>는 두 사람의 MBTI·나이·혈액형으로 연인,
           친구, 썸, 소개팅 등 관계별 궁합 점수를 AI가 분석해주는 무료
-          테스트입니다. 12띠·12별자리 궁합 점수, 이름·생일 궁합, 띠별 신년운세도 함께 볼 수 있습니다.
+          테스트입니다. 12띠·12별자리 궁합 점수, 이름·생일 궁합, 띠별·별자리 신년운세와 무료 신년 사주도 함께 볼 수 있습니다.
         </p>
         <p className="mt-2">© 2026 몇점이야?</p>
       </footer>
