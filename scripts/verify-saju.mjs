@@ -9,10 +9,12 @@
  *  - 절입 시각: 한국천문연구원 월력요항·일본 국립천문대 역서 (KST, 분 단위)
  *  - 일진: 1900-01-01 갑술일, 2000-01-01 무오일 (만세력 공통 기준점)
  *  - 서울 시간대 이력: 1988 서머타임(UTC+10), 1954~61 표준시 UTC+8:30
+ *  - 음력: 설날·추석·윤달 공개 날짜, 그리고 모든 음력 초하루가 천문 계산한 합삭(KST 날짜)과 같은지
  * 하나라도 틀리면 exit 1.
  */
 import * as S from "../src/lib/saju.ts";
 import * as Z from "../src/lib/zodiac-fortune.ts";
+import * as L from "../src/lib/lunar.ts";
 
 let fail = 0;
 function check(name, got, want) {
@@ -78,6 +80,73 @@ check(
 const leo = Z.zodiacFortuneScore(2027, "leo");
 check("사자자리 목성 하우스 (상반기 1, 하반기 2)", leo.jupiterHouses.map((j) => j.house), [1, 2]);
 check("천칭자리 토성 7하우스 오포지션", [Z.zodiacFortuneScore(2027, "libra").saturnHouse, Z.zodiacFortuneScore(2027, "libra").saturnAspect], [7, "오포지션(180°)"]);
+
+// ---- 음력 ----
+const ymd = (x) => (x ? `${x.y}-${String(x.m).padStart(2, "0")}-${String(x.d).padStart(2, "0")}` : "null");
+for (const [y, want] of [
+  [1990, "1990-01-27"], [2000, "2000-02-05"], [2010, "2010-02-14"], [2017, "2017-01-28"], [2020, "2020-01-25"],
+  [2023, "2023-01-22"], [2024, "2024-02-10"], [2025, "2025-01-29"], [2026, "2026-02-17"], [2027, "2027-02-07"],
+]) check(`${y} 설날`, ymd(L.lunarToSolar(y, 1, 1)), want);
+check("2024 추석", ymd(L.lunarToSolar(2024, 8, 15)), "2024-09-17");
+check("2025 추석", ymd(L.lunarToSolar(2025, 8, 15)), "2025-10-06");
+check("윤달 2012·2017·2020·2023·2025", [2012, 2017, 2020, 2023, 2025].map(L.leapMonthOf), [3, 5, 4, 2, 6]);
+check("2023 윤2월 1일", ymd(L.lunarToSolar(2023, 2, 1, true)), "2023-03-22");
+check("윤달 없는 달의 윤달은 null", L.lunarToSolar(2024, 2, 1, true), null);
+
+let roundTrip = 0;
+for (let t = Date.UTC(1929, 2, 1); t < Date.UTC(2050, 10, 1); t += 86_400_000) {
+  const dt = new Date(t);
+  const s = { y: dt.getUTCFullYear(), m: dt.getUTCMonth() + 1, d: dt.getUTCDate() };
+  const l = L.solarToLunar(s);
+  if (ymd(l && L.lunarToSolar(l.y, l.m, l.d, l.leap)) !== ymd(s)) roundTrip++;
+}
+check("양력→음력→양력 왕복 실패 (1929~2050 매일)", roundTrip, 0);
+
+// 달 황경: Meeus 47장 주요 24항 (약 0.1°, 합삭 시각 오차 10분 안팎)
+const RAD = Math.PI / 180;
+function moonLon(ms) {
+  const T = ((ms - Date.UTC(2000, 0, 1, 12)) / 86_400_000 + 69 / 86400) / 36525;
+  const Lp = 218.3164477 + 481267.88123421 * T;
+  const D = 297.8501921 + 445267.1114034 * T;
+  const M = 357.5291092 + 35999.0502909 * T;
+  const Mp = 134.9633964 + 477198.8675055 * T;
+  const F = 93.272095 + 483202.0175233 * T;
+  const s = (a) => Math.sin(a * RAD);
+  const t =
+    6.288774 * s(Mp) + 1.274027 * s(2 * D - Mp) + 0.658314 * s(2 * D) + 0.213618 * s(2 * Mp) -
+    0.185116 * s(M) - 0.114332 * s(2 * F) + 0.058793 * s(2 * D - 2 * Mp) + 0.057066 * s(2 * D - M - Mp) +
+    0.053322 * s(2 * D + Mp) + 0.045758 * s(2 * D - M) - 0.040923 * s(M - Mp) - 0.03472 * s(D) -
+    0.030383 * s(M + Mp) + 0.015327 * s(2 * D - 2 * F) - 0.012528 * s(Mp + 2 * F) + 0.01098 * s(Mp - 2 * F) +
+    0.010675 * s(4 * D - Mp) + 0.010034 * s(3 * Mp) + 0.008548 * s(4 * D - 2 * Mp) - 0.007888 * s(2 * D + M - Mp) -
+    0.006766 * s(2 * D + M) - 0.005163 * s(D - Mp) + 0.004987 * s(D + M) + 0.004036 * s(2 * D - M + Mp);
+  return (((Lp + t - 0.00478 * s(125.04 - 1934.136 * T)) % 360) + 360) % 360;
+}
+function newMoonNear(ms) {
+  let t = ms;
+  for (let i = 0; i < 30; i++) {
+    const e = ((moonLon(t) - S.sunLongitude(t) + 540) % 360) - 180;
+    t -= (e / 12.19) * 86_400_000;
+    if (Math.abs(e) < 1e-5) break;
+  }
+  return t;
+}
+let months = 0;
+const offDays = [];
+for (let y = 1930; y <= 2050; y++) {
+  const lm = L.leapMonthOf(y);
+  for (let m = 1; m <= 12; m++) {
+    for (const leap of m === lm ? [false, true] : [false]) {
+      const s = L.lunarToSolar(y, m, 1, leap);
+      const nm = newMoonNear(Date.UTC(s.y, s.m - 1, s.d, 3));
+      // 1954-03-21 ~ 1961-08-09 한국 표준시는 UTC+8:30
+      const off = nm >= Date.UTC(1954, 2, 20, 15) && nm < Date.UTC(1961, 7, 9, 15) ? 8.5 : 9;
+      const local = new Date(nm + off * 3_600_000);
+      months++;
+      if (ymd({ y: local.getUTCFullYear(), m: local.getUTCMonth() + 1, d: local.getUTCDate() }) !== ymd(s)) offDays.push(`${y}.${leap ? "윤" : ""}${m}`);
+    }
+  }
+}
+check(`음력 초하루 = 합삭 날짜 (${months}개월)`, offDays, []);
 
 console.log(fail ? `\n❌ ${fail}건 실패` : "\n✅ 전부 통과");
 process.exit(fail ? 1 : 0);
