@@ -8,7 +8,7 @@
 export const SITE_URL = "https://score.drawyourmind.com";
 export const SITE_NAME = "몇점이야?";
 export const SITE_DESCRIPTION =
-  "두 사람의 MBTI, 나이, 혈액형을 입력하면 연인·친구·썸·소개팅 등 관계별 궁합 점수를 AI가 분석해주는 무료 테스트. B급 감성 한 줄 평과 결과 공유까지.";
+  "MBTI·나이·혈액형으로 보는 AI 궁합 점수 테스트에 띠·별자리·이름·생일 궁합, 오늘의 운세, 무료 사주와 신년운세까지 모은 무료 궁합·운세 모음. 회원가입 없이 바로 보고 결과도 공유해.";
 
 export interface Faq {
   q: string;
