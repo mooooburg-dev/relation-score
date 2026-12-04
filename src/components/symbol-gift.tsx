@@ -19,7 +19,16 @@ export interface SymbolGiftSet {
   query: Record<string, string>;
 }
 
-export function SymbolGiftCard({ sets, lead }: { sets: SymbolGiftSet[]; lead: string }) {
+export function SymbolGiftCard({
+  sets,
+  lead,
+  title,
+}: {
+  sets: SymbolGiftSet[];
+  lead: string;
+  /** 기본 제목은 받는 사람 기준("말띠에게 선물한다면"). 시즌 이벤트처럼 받는 사람이 아닌 경우 직접 넘긴다 */
+  title?: string;
+}) {
   if (!GIFT_LINKS_READY) return null;
   const visible = sets
     .map((s) => ({ ...s, items: s.items.filter((i) => i.url) }))
@@ -34,7 +43,7 @@ export function SymbolGiftCard({ sets, lead }: { sets: SymbolGiftSet[]; lead: st
         </span>
         <div className="flex flex-col">
           <h2 className="text-base font-extrabold leading-snug">
-            {visible.length > 1 ? "둘 중 누구에게 선물해?" : `${visible[0].name}에게 선물한다면`}
+            {title ?? (visible.length > 1 ? "둘 중 누구에게 선물해?" : `${visible[0].name}에게 선물한다면`)}
           </h2>
           <p className="text-xs leading-relaxed text-foreground/60">{lead}</p>
         </div>
