@@ -37,6 +37,7 @@ import { ttiInfo, ttiName } from "@/lib/tti";
 import { zodiacOf } from "@/lib/zodiac-rules";
 import { zodiacInfo, zodiacName } from "@/lib/zodiac";
 import { zodiacFortunePath } from "@/lib/zodiac-fortune";
+import { solarToLunar } from "@/lib/lunar";
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
@@ -60,6 +61,7 @@ function Char({ hanja, ko, element, god }: { hanja: string; ko: string; element:
 export function SajuResult({ birth }: { birth: BirthInput }) {
   const s = calcSaju(birth);
   const me = s.day.stem;
+  const lunarDate = solarToLunar(birth);
   const year = sajuYear(s, SAJU_YEAR);
   const counts = elementCounts(s);
   const max = Math.max(...counts.map((c) => c.count), 1);
@@ -73,7 +75,10 @@ export function SajuResult({ birth }: { birth: BirthInput }) {
 
   return (
     <div className="flex flex-col gap-4">
-      <p className="text-center text-xs font-bold text-foreground/50">{birthLabel(birth)} 양력</p>
+      <p className="text-center text-xs font-bold text-foreground/50">
+        양력 {birthLabel(birth)}
+        {lunarDate && ` · 음력 ${lunarDate.y}.${lunarDate.leap ? "윤" : ""}${lunarDate.m}.${lunarDate.d}`}
+      </p>
 
       {/* 사주팔자 표 */}
       <div>
