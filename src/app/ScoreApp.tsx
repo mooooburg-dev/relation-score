@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useCallback, useEffect, useState } from "react";
+import { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import AdUnit from "./AdUnit";
@@ -101,7 +101,7 @@ function clearMe() {
   }
 }
 
-function HomeContent({ initialId }: { initialId?: string }) {
+function HomeContent({ initialId, embedded }: { initialId?: string; embedded?: boolean }) {
   const searchParams = useSearchParams();
 
   const [step, setStep] = useState(1);
@@ -114,6 +114,11 @@ function HomeContent({ initialId }: { initialId?: string }) {
   const [fromShare, setFromShare] = useState(false);
   const [error, setError] = useState("");
   const [toast, setToast] = useState("");
+  const rootRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    if (embedded && step === 3) rootRef.current?.scrollIntoView({ block: "start" });
+  }, [embedded, step]);
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);
@@ -321,16 +326,24 @@ function HomeContent({ initialId }: { initialId?: string }) {
     window.history.replaceState(null, "", "/");
   };
 
+  // 홈에서는 서비스 카드 아래에 있어서, 결과(공유 링크·?mm= 프리필 포함)가 뜨면 이 위치로 내려 준다
+  const Tag = embedded ? "section" : "main";
   return (
-    <main
-      className={`mx-auto flex w-full max-w-[480px] flex-col px-5 pt-8 ${
+    <Tag
+      id={embedded ? "mbti-test" : undefined}
+      ref={rootRef}
+      className={`mx-auto flex w-full max-w-[480px] scroll-mt-16 flex-col px-5 ${embedded ? "pt-2" : "pt-8"} ${
         bannerVisible ? "pb-24" : "pb-12"
       }`}
     >
       <header className="mb-6 text-center">
-        <h1 className="text-2xl font-extrabold tracking-tight text-primary">
-          몇점이야? 🔮
-        </h1>
+        {embedded ? (
+          <h2 className="text-2xl font-extrabold tracking-tight text-primary">MBTI 궁합 테스트 🔮</h2>
+        ) : (
+          <h1 className="text-2xl font-extrabold tracking-tight text-primary">
+            몇점이야? 🔮
+          </h1>
+        )}
         <p className="mt-1 text-sm text-foreground/60">
           MBTI로 보는 우리 사이 궁합 점수
         </p>
@@ -379,7 +392,7 @@ function HomeContent({ initialId }: { initialId?: string }) {
           {toast}
         </div>
       )}
-    </main>
+    </Tag>
   );
 }
 
@@ -903,10 +916,10 @@ function ResultSkeleton() {
   );
 }
 
-export default function ScoreApp({ initialId }: { initialId?: string }) {
+export default function ScoreApp({ initialId, embedded }: { initialId?: string; embedded?: boolean }) {
   return (
     <Suspense fallback={null}>
-      <HomeContent initialId={initialId} />
+      <HomeContent initialId={initialId} embedded={embedded} />
     </Suspense>
   );
 }

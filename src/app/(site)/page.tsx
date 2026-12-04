@@ -13,6 +13,7 @@ import { ZODIAC_INDEX_PATH } from "@/lib/zodiac";
 import { SAJU_PATH } from "@/lib/saju";
 import { zodiacFortuneIndexPath } from "@/lib/zodiac-fortune";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+import { NAV, NAV_GROUPS } from "@/lib/nav";
 
 // 구조화 데이터 (SEO/AEO) — 답변 엔진이 서비스와 FAQ를 이해하도록.
 // 레이아웃에 두면 모든 페이지에 이 FAQPage 가 붙어, 자기 FAQPage 를 가진
@@ -38,7 +39,15 @@ const jsonLd = {
           name: "몇점이야?는 어떤 서비스인가요?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "두 사람의 MBTI, 나이, 성별, 혈액형을 입력하면 연인·친구·직장동료·가족·소개팅·썸 등 관계 유형에 맞춰 궁합 점수를 AI가 분석해주는 무료 테스트입니다.",
+            text: "MBTI 궁합 테스트를 중심으로 띠·별자리·이름·생일 궁합, 오늘의 운세, 무료 사주와 신년운세를 한곳에서 볼 수 있는 무료 궁합·운세 모음입니다. MBTI 궁합은 두 사람의 MBTI·나이·성별·혈액형으로 관계 유형별 점수를 AI가 분석해 줍니다.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "어떤 궁합과 운세를 볼 수 있나요?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "궁합은 MBTI 궁합(AI 분석), 12띠 궁합, 12별자리 궁합, 이름 궁합(획수), 생일 궁합을, 운세는 띠·별자리 오늘의 운세, 띠별·별자리 신년운세, 생년월일시로 보는 무료 사주를 볼 수 있습니다. 커플 기념일 계산기와 선물 추천도 있습니다.",
           },
         },
         {
@@ -84,10 +93,12 @@ export default function Page() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <ScoreApp />
-      {/* 검색 유입/크롤링용 콘텐츠 링크 (앱 아래) */}
-      <section className="mx-auto flex w-full max-w-[480px] flex-col gap-4 px-5 pb-8">
-        {/* 재방문용: 생일 저장한 사람에겐 오늘 점수, 아니면 저장 유도 한 줄 */}
+      <main className="mx-auto flex w-full max-w-[480px] flex-col gap-4 px-5 pb-6 pt-6">
+        <header className="text-center">
+          <h1 className="text-2xl font-extrabold tracking-tight text-primary">몇점이야? 🔮</h1>
+          <p className="mt-1 text-sm text-foreground/60">MBTI·띠·별자리 궁합부터 사주·신년운세까지</p>
+        </header>
+        {/* 다가오는 시즌 이벤트 배너 (45일 전부터) */}
         <EventBanner />
         {/* 신년 시즌(12~2월) 진입점: 띠·사주·별자리 신년운세 */}
         <div className="rounded-3xl bg-white p-4 shadow-sm">
@@ -115,34 +126,16 @@ export default function Page() {
             </Link>
           </div>
         </div>
+        {/* 재방문용: 생일 저장한 사람에겐 오늘 점수, 아니면 저장 유도 한 줄 */}
         <MyToday variant="compact" />
         <RecentHistory limit={3} />
+        <ServiceCards />
+      </main>
+      {/* 원래 홈 메인이던 MBTI 궁합 테스트. 공유·?mm= 로 결과가 뜨면 이 위치로 스크롤된다 */}
+      <ScoreApp embedded />
+      {/* 검색 유입/크롤링용 콘텐츠 링크 (앱 아래) */}
+      <section className="mx-auto flex w-full max-w-[480px] flex-col gap-4 px-5 pb-8">
         <ArticleAd />
-        <div className="grid grid-cols-2 gap-2">
-          <Link
-            href="/name"
-            className="rounded-3xl bg-white p-4 text-center shadow-sm transition hover:text-primary"
-          >
-            <span className="block text-2xl">💘</span>
-            <span className="text-sm font-extrabold">이름 궁합</span>
-            <span className="block text-[11px] text-foreground/50">획수로 보는 퍼센트</span>
-          </Link>
-          <Link
-            href="/birthday"
-            className="rounded-3xl bg-white p-4 text-center shadow-sm transition hover:text-primary"
-          >
-            <span className="block text-2xl">🎂</span>
-            <span className="text-sm font-extrabold">생일 궁합</span>
-            <span className="block text-[11px] text-foreground/50">띠 + 별자리 한 번에</span>
-          </Link>
-          <Link
-            href="/anniversary"
-            className="col-span-2 rounded-3xl bg-white p-4 text-center shadow-sm transition hover:text-primary"
-          >
-            <span className="text-sm font-extrabold">💑 커플 기념일 계산기</span>
-            <span className="block text-[11px] text-foreground/50">우리 100일·1주년은 언제? D-day 바로 계산</span>
-          </Link>
-        </div>
         <div className="rounded-3xl bg-white p-4 shadow-sm">
           <div className="mb-3 flex items-center justify-between">
             <h2 className="text-base font-extrabold">MBTI별 궁합 순위</h2>
@@ -205,5 +198,36 @@ export default function Page() {
         </div>
       </section>
     </>
+  );
+}
+
+/** 서비스 카드 — 헤더 메뉴와 같은 목록(nav.ts)을 묶음별로 보여 준다 */
+function ServiceCards() {
+  return (
+    <nav aria-label="전체 서비스" className="flex flex-col gap-3">
+      {NAV_GROUPS.map((g) => (
+        <section key={g} className="rounded-3xl bg-white p-4 shadow-sm">
+          <h2 className="mb-2.5 text-base font-extrabold">{g}</h2>
+          <ul className="grid grid-cols-2 gap-2 [&>li:last-child:nth-child(odd)]:col-span-2">
+            {NAV.filter((n) => n.group === g).map((n) => (
+              <li key={n.href}>
+                <Link
+                  href={n.href}
+                  className="flex min-h-14 items-center gap-2 rounded-2xl bg-background px-3 py-2 transition hover:text-primary"
+                >
+                  <span className="text-xl" aria-hidden>
+                    {n.emoji}
+                  </span>
+                  <span className="flex min-w-0 flex-col">
+                    <span className="truncate text-sm font-extrabold">{n.label}</span>
+                    <span className="truncate text-[11px] text-foreground/50">{n.desc}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </nav>
   );
 }

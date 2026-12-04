@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { loadKoreanFont } from "@/lib/og";
 
-export const alt = "몇점이야? - MBTI 궁합 점수 테스트";
+export const alt = "몇점이야? - MBTI 궁합 테스트, 띠·별자리 궁합과 무료 사주·신년운세";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

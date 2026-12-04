@@ -204,7 +204,7 @@ function feedItems(): FeedItem[] {
       description: summarize(FEED_DESCRIPTION),
     },
     {
-      title: `${SITE_NAME} - MBTI 궁합 점수 테스트`,
+      title: `${SITE_NAME} - MBTI 궁합 테스트, 띠·별자리 궁합과 무료 사주·신년운세`,
       path: "/",
       description:
         "두 사람의 MBTI·나이·혈액형을 넣으면 관계별 궁합 점수를 AI가 분석해주는 무료 테스트.",

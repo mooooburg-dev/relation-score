@@ -8,6 +8,7 @@ import { LATEST_FORTUNE_YEAR, fortuneIndexPath } from "@/lib/fortune";
 import { ZODIAC_IDS, ZODIAC_INDEX_PATH, zodiacName, zodiacTypePath } from "@/lib/zodiac";
 import { FamilyLinks } from "@/components/family";
 import AdminEntry from "@/components/admin-entry";
+import SiteHeader from "@/components/site-header";
 
 const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
@@ -18,7 +19,7 @@ const DESCRIPTION = SITE_DESCRIPTION;
 // (/admin 은 root layout만 상속하므로 GA·AdSense·footer가 붙지 않는다)
 export const metadata: Metadata = {
   title: {
-    default: "몇점이야? - MBTI 궁합 점수 테스트",
+    default: "몇점이야? - MBTI 궁합 테스트, 띠·별자리 궁합과 무료 사주·신년운세",
     template: "%s | 몇점이야?",
   },
   description: DESCRIPTION,
@@ -49,12 +50,12 @@ export const metadata: Metadata = {
     locale: "ko_KR",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "몇점이야? - MBTI 궁합 점수 테스트",
+    title: "몇점이야? - MBTI 궁합 테스트, 띠·별자리 궁합과 무료 사주·신년운세",
     description: DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: "몇점이야? - MBTI 궁합 점수 테스트",
+    title: "몇점이야? - MBTI 궁합 테스트, 띠·별자리 궁합과 무료 사주·신년운세",
     description: DESCRIPTION,
   },
   robots: {
@@ -111,6 +112,7 @@ export default function SiteLayout({
           </Script>
         </>
       )}
+      <SiteHeader />
       {children}
       <footer className="mx-auto w-full max-w-[480px] px-5 pb-10 pt-2 text-center text-xs leading-relaxed text-foreground/40">
         <nav aria-label="MBTI 궁합 바로가기" className="mb-4">
