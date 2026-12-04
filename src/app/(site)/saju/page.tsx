@@ -11,14 +11,18 @@ import {
   faqLd,
 } from "@/components/seo";
 import { GoldboxCta } from "@/components/gift";
+import { TtiGiftCard } from "@/components/tti";
 import SajuApp from "@/components/saju-app";
 import { SITE_URL, type Faq } from "@/lib/site";
-import { YEAR_MAX } from "@/lib/tti";
+import { YEAR_MAX, ttiName } from "@/lib/tti";
 import {
+  BRANCHES_HANJA,
+  BRANCH_ELEMENT,
   ELEMENT_CLASS,
   SAJU_PATH,
   SAJU_YEAR,
   STEMS_HANJA,
+  branchTti,
   STEM_ELEMENT,
   jeolTimes,
   kstTimeLabel,
@@ -27,14 +31,19 @@ import {
   sajuScoreEmoji,
   sajuStemPath,
   stemName,
+  stemYinYang,
   yearPillar,
 } from "@/lib/saju";
 import { getSajuStem, sajuStemRanking } from "@/lib/saju-content";
-import { fortuneIndexPath } from "@/lib/fortune";
+import { fortuneIndexPath, yearLabel } from "@/lib/fortune";
 import { zodiacFortuneIndexPath } from "@/lib/zodiac-fortune";
 
 const Y = SAJU_YEAR;
 const P = yearPillar(Y);
+/** "붉은 양" */
+const COLOR = yearLabel(Y).color;
+/** "음의 화(丁), 땅 기운은 토(未)" */
+const ELEMENTS_TEXT = `${stemYinYang(P.stem)}의 ${STEM_ELEMENT[P.stem]}(${STEMS_HANJA[P.stem]}), 땅 기운은 ${BRANCH_ELEMENT[P.branch]}(${BRANCHES_HANJA[P.branch]})`;
 const TITLE = `무료 사주 - ${Y} 신년 사주 풀이, 만세력으로 보는 내 사주팔자`;
 const DESCRIPTION = `생년월일과 태어난 시간만 넣으면 만세력으로 사주팔자(년주·월주·일주·시주)를 바로 뽑아 줘. 내 일간과 오행 분포, ${Y}년 ${pillarName(P)}년 신년 사주 점수와 월별 흐름까지 무료로. 회원가입·저장 없이 브라우저에서 계산해.`;
 
@@ -72,7 +81,7 @@ export default function SajuPage() {
     },
     {
       q: `${Y}년은 무슨 해야?`,
-      a: `${Y}년은 ${pillarName(P)}년(${pillarHanja(P)}年), 붉은 양의 해야. 하늘 기운은 음의 불(丁), 땅 기운은 흙(未)이야. 사주에서는 입춘인 ${Y}년 ${kstTimeLabel(ipchun.ms)}부터 ${pillarName(P)}년으로 봐.`,
+      a: `${Y}년은 ${pillarName(P)}년(${pillarHanja(P)}年), ${COLOR}의 해야. 하늘 기운은 ${ELEMENTS_TEXT}이야. 사주에서는 입춘인 ${Y}년 ${kstTimeLabel(ipchun.ms)}부터 ${pillarName(P)}년으로 봐.`,
     },
     {
       q: "사주에서 띠는 설날 기준이야, 입춘 기준이야?",
@@ -92,7 +101,7 @@ export default function SajuPage() {
     },
     {
       q: "신년 사주 점수는 어떻게 매겨?",
-      a: `${Y}년의 천간(丁)이 내 일간에게 어떤 십성(재물·관운·인성 등)인지로 기본 점수를 정하고, 사주가 신강인지 신약인지, 생활 터전을 뜻하는 일지가 그 해 지지(未)와 합인지 충인지를 더하고 빼서 계산해. 같은 사주면 언제 봐도 같은 점수가 나와.`,
+      a: `${Y}년의 천간(${STEMS_HANJA[P.stem]})이 내 일간에게 어떤 십성(재물·관운·인성 등)인지로 기본 점수를 정하고, 사주가 신강인지 신약인지, 생활 터전을 뜻하는 일지가 그 해 지지(${BRANCHES_HANJA[P.branch]})와 합인지 충인지를 더하고 빼서 계산해. 같은 사주면 언제 봐도 같은 점수가 나와.`,
     },
     {
       q: "입력한 생년월일이 저장돼?",
@@ -140,7 +149,7 @@ export default function SajuPage() {
         <h1 className="mt-2 text-3xl font-extrabold tracking-tight">
           무료 사주 · {Y} 신년 사주
           <span className="mt-1 block text-base font-bold text-foreground/50">
-            {pillarName(P)}년({pillarHanja(P)}) · 붉은 양의 해
+            {pillarName(P)}년({pillarHanja(P)}) · {COLOR}의 해
           </span>
         </h1>
         <p className="mt-3 text-left text-sm leading-relaxed text-foreground/70">
@@ -211,10 +220,16 @@ export default function SajuPage() {
           </li>
           <li>
             <b>🧧 신년 사주(세운)</b> — 그 해의 두 글자({pillarName(P)})가 내 사주와 어떤 관계인지로 한 해 흐름을 봐.
-            {Y}년의 丁(음의 불)이 나에게 재물이면 재물운, 관이면 직장운의 해가 되는 식이야.
+            {Y}년의 {STEMS_HANJA[P.stem]}({stemYinYang(P.stem)}의 {STEM_ELEMENT[P.stem]})이 나에게 재물이면 재물운, 관이면 직장운의 해가 되는 식이야.
           </li>
         </ul>
       </Card>
+
+      <TtiGiftCard
+        ttis={[branchTti(yearPillar(Y).branch)]}
+        entry="fortune"
+        lead={`${Y}년은 ${ttiName(branchTti(yearPillar(Y).branch))}의 해. 새해 선물로 상징 아이템은 의미까지 챙길 수 있어`}
+      />
 
       <GoldboxCta
         campaign="family_saju-cta"

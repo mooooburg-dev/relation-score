@@ -256,7 +256,7 @@ export interface Saju {
   hour: Pillar | null;
   /** 절입 시각과 가까워 년주·월주가 달라질 수 있음 (그 절기 이름) */
   nearJeol: string | null;
-  /** 23:30 이후 출생이라 다음 날 일주로 봤다 */
+  /** 자시(평균태양시 23시, 지금 시계로 23:30) 이후 출생이라 다음 날 일주로 봤다 */
   nightRollover: boolean;
   /** 그 당시 서울 시계가 지금 표준시(UTC+9)와 달랐던 분 (서머타임 +60, 1954~61년 −30). 0 이면 보정 없음 */
   clockShiftMin: number;
@@ -442,6 +442,12 @@ export interface SajuYear {
 
 const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
 
+/** "정재야" / "상관이야" — 받침 유무로 서술격 조사 고르기 */
+export function iya(word: string): string {
+  const code = word.charCodeAt(word.length - 1) - 0xac00;
+  return word + (code >= 0 && code % 28 !== 0 ? "이야" : "야");
+}
+
 /** 내 사주 × 그 해(세운) 점수 */
 export function sajuYear(s: Saju, year: number): SajuYear {
   const y = yearPillar(year);
@@ -450,7 +456,7 @@ export function sajuYear(s: Saju, year: number): SajuYear {
     {
       name: `세운 천간 ${STEMS[y.stem]}${STEM_ELEMENT[y.stem]} = ${base.god}`,
       delta: base.score - 70,
-      desc: `${year}년의 하늘 기운(${STEMS_HANJA[y.stem]})이 내 일간에게 ${base.god}이야. ${TEN_GOD_DESC[base.god]}.`,
+      desc: `${year}년의 하늘 기운(${STEMS_HANJA[y.stem]})이 내 일간에게 ${iya(base.god)}. ${TEN_GOD_DESC[base.god]}.`,
     },
   ];
 

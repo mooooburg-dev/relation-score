@@ -26,7 +26,7 @@ import { getZodiacFortune, getZodiacFortuneSigns } from "@/lib/zodiac-fortune-co
 export const dynamic = "force-static";
 
 const FEED_DESCRIPTION =
-  "MBTI 16가지 유형별 궁합 순위와 136가지 조합, 12띠·12별자리 78가지 조합의 관계별 궁합 점수와 띠별 신년운세.";
+  "MBTI 16가지 유형별 궁합 순위와 136가지 조합, 12띠·12별자리 78가지 조합의 관계별 궁합 점수, 띠별·별자리 신년운세와 무료 신년 사주.";
 
 interface FeedItem {
   title: string;

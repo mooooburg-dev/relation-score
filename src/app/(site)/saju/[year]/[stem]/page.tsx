@@ -14,10 +14,14 @@ import {
   faqLd,
 } from "@/components/seo";
 import { GoldboxCta } from "@/components/gift";
+import { TtiGiftCard } from "@/components/tti";
+import { ttiName } from "@/lib/tti";
 import { FamilyCard } from "@/components/family";
 import { SITE_URL } from "@/lib/site";
 import { lastmodFor } from "@/lib/lastmod";
 import {
+  BRANCHES_HANJA,
+  BRANCH_ELEMENT,
   ELEMENT_CLASS,
   ELEMENT_HANJA,
   SAJU_PATH,
@@ -26,6 +30,7 @@ import {
   STEM_IMAGE,
   STEM_SLUGS,
   TEN_GOD_DESC,
+  branchTti,
   isStemSlug,
   monthPillarOf,
   pillarHanja,
@@ -164,7 +169,8 @@ export default async function SajuStemPage({ params }: { params: Promise<Params>
         <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-2 text-sm">
           <dt className="font-bold text-foreground/60">그 해</dt>
           <dd>
-            {pillarName(yp)}년 — 하늘 丁(음의 화) · 땅 未(토)
+            {pillarName(yp)}년 — 하늘 {STEMS_HANJA[yp.stem]}({stemYinYang(yp.stem)}의 {STEM_ELEMENT[yp.stem]}) · 땅{" "}
+            {BRANCHES_HANJA[yp.branch]}({BRANCH_ELEMENT[yp.branch]})
           </dd>
           <dt className="font-bold text-foreground/60">십성</dt>
           <dd>
@@ -208,6 +214,12 @@ export default async function SajuStemPage({ params }: { params: Promise<Params>
           </p>
         </Card>
       ))}
+
+      <TtiGiftCard
+        ttis={[branchTti(yearPillar(year).branch)]}
+        entry="fortune"
+        lead={`${year}년은 ${ttiName(branchTti(yearPillar(year).branch))}의 해. 새해 선물로 상징 아이템은 의미까지 챙길 수 있어`}
+      />
 
       <GoldboxCta
         campaign="family_saju-stem-cta"

@@ -120,7 +120,7 @@ export function SajuResult({ birth }: { birth: BirthInput }) {
           {s.clockShiftMin < 0 && (
             <li>🕐 그 시절 표준시(UTC+8:30) 기준 시각이라 지금 시계와 {-s.clockShiftMin}분 차이를 반영했어.</li>
           )}
-          {s.nightRollover && <li>🌙 밤 11시 30분 이후 출생이라 다음 날 일주(자시)로 봤어.</li>}
+          {s.nightRollover && <li>🌙 자시(子時)가 시작된 뒤(지금 시계로 밤 11시 30분 무렵 이후) 태어나 다음 날 일주로 봤어.</li>}
           {birth.hh === null && <li>⏰ 태어난 시간을 모르면 시주 없이 여섯 글자로 봐. 일간·신년운은 그대로 볼 수 있어.</li>}
         </ul>
       </div>

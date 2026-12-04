@@ -3,12 +3,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Card } from "@/components/seo";
 import { GoldboxCta } from "@/components/gift";
+import { TtiGiftCard } from "@/components/tti";
 import { FamilyCard } from "@/components/family";
 import { SajuResult } from "@/components/saju-result";
 import KakaoShareButton from "@/components/kakao-share";
-import { SAJU_PATH, SAJU_YEAR, calcSaju, sajuScoreLabel, sajuYear, stemName } from "@/lib/saju";
+import { SAJU_PATH, SAJU_YEAR, branchTti, calcSaju, sajuScoreLabel, sajuYear, stemName, yearPillar } from "@/lib/saju";
 import { decodeSajuShare } from "@/lib/saju-share";
-import { YEAR_MAX } from "@/lib/tti";
+import { YEAR_MAX, ttiName } from "@/lib/tti";
 import { recordToolView } from "@/lib/tool-views";
 
 type Params = { code: string };
@@ -53,6 +54,12 @@ export default async function SajuSharePage({ params }: { params: Promise<Params
         나도 무료로 사주 보기 🧧
       </Link>
       <KakaoShareButton path={`/saju/r/${code}`} where="saju-share" label="이 결과 카톡으로 보내기" />
+      <TtiGiftCard
+        ttis={[branchTti(yearPillar(SAJU_YEAR).branch)]}
+        entry="fortune"
+        lead={`${SAJU_YEAR}년은 ${ttiName(branchTti(yearPillar(SAJU_YEAR).branch))}의 해. 새해 선물로 상징 아이템은 의미까지 챙길 수 있어`}
+      />
+
       <GoldboxCta
         campaign="family_saju-share-cta"
         content="saju_share"

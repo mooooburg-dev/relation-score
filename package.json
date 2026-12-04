@@ -10,7 +10,8 @@
     "lastmod": "node scripts/update-lastmod.mjs",
     "tti-content": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/generate-tti.mjs",
     "gift-links": "node scripts/gen-coupang-links.mjs",
-    "gift-preview": "node scripts/gen-gift-preview.mjs"
+    "gift-preview": "node scripts/gen-gift-preview.mjs",
+    "verify-saju": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./scripts/lib/ts-ext.mjs scripts/verify-saju.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.108.2",

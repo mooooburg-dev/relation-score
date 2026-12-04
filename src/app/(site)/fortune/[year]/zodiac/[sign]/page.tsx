@@ -192,7 +192,9 @@ export default async function ZodiacFortunePage({ params }: { params: Promise<Pa
       <ArticleAd />
 
       <Card>
-        <SectionTitle>상반기 (1~7월)</SectionTitle>
+        <SectionTitle>
+          상반기 ({h1.from}~{h1.to})
+        </SectionTitle>
         <p className="-mt-1 mb-2 text-xs text-foreground/50">
           목성 {zodiacName(h1.sign)} · {h1.house}하우스({HOUSE_THEME[h1.house]})
         </p>
@@ -200,7 +202,9 @@ export default async function ZodiacFortunePage({ params }: { params: Promise<Pa
       </Card>
       {h2 && (
         <Card>
-          <SectionTitle>하반기 (7월 말~12월)</SectionTitle>
+          <SectionTitle>
+            하반기 ({h2.from}~{h2.to})
+          </SectionTitle>
           <p className="-mt-1 mb-2 text-xs text-foreground/50">
             목성 {zodiacName(h2.sign)} · {h2.house}하우스({HOUSE_THEME[h2.house]})
           </p>
