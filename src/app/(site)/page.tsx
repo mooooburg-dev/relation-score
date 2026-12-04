@@ -10,6 +10,8 @@ import MyToday from "@/components/my-today";
 import RecentHistory from "@/components/recent-history";
 import EventBanner from "@/components/event-banner";
 import { ZODIAC_INDEX_PATH } from "@/lib/zodiac";
+import { SAJU_PATH } from "@/lib/saju";
+import { zodiacFortuneIndexPath } from "@/lib/zodiac-fortune";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 // 구조화 데이터 (SEO/AEO) — 답변 엔진이 서비스와 FAQ를 이해하도록.
@@ -87,6 +89,32 @@ export default function Page() {
       <section className="mx-auto flex w-full max-w-[480px] flex-col gap-4 px-5 pb-8">
         {/* 재방문용: 생일 저장한 사람에겐 오늘 점수, 아니면 저장 유도 한 줄 */}
         <EventBanner />
+        {/* 신년 시즌(12~2월) 진입점: 띠·사주·별자리 신년운세 */}
+        <div className="rounded-3xl bg-white p-4 shadow-sm">
+          <h2 className="mb-3 text-base font-extrabold">
+            🧧 {LATEST_FORTUNE_YEAR} 신년운세 · {yearLabel(LATEST_FORTUNE_YEAR).ganji}
+          </h2>
+          <div className="grid grid-cols-3 gap-2 text-center">
+            <Link href={SAJU_PATH} className="rounded-2xl bg-primary/10 px-1 py-3 text-primary">
+              <span className="block text-xl" aria-hidden>
+                🧧
+              </span>
+              <span className="block text-xs font-extrabold">무료 신년 사주</span>
+            </Link>
+            <Link href={fortuneIndexPath(LATEST_FORTUNE_YEAR)} className="rounded-2xl bg-background px-1 py-3 hover:text-primary">
+              <span className="block text-xl" aria-hidden>
+                {ttiInfo(yearLabel(LATEST_FORTUNE_YEAR).tti).emoji}
+              </span>
+              <span className="block text-xs font-extrabold">띠별 운세</span>
+            </Link>
+            <Link href={zodiacFortuneIndexPath(LATEST_FORTUNE_YEAR)} className="rounded-2xl bg-background px-1 py-3 hover:text-primary">
+              <span className="block text-xl" aria-hidden>
+                🪐
+              </span>
+              <span className="block text-xs font-extrabold">별자리 운세</span>
+            </Link>
+          </div>
+        </div>
         <MyToday variant="compact" />
         <RecentHistory limit={3} />
         <ArticleAd />

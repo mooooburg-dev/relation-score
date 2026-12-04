@@ -1,1478 +1,1578 @@
 {
   "/": {
-    "hash": "f5a3a70705357973",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8aeb1bebbcfd54f0",
+    "lastmod": "2026-12-04T12:22:46.124Z"
+  },
+  "/anniversary": {
+    "hash": "71e073eefac3f38e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/birthday": {
-    "hash": "4bf2cf0ef98afe05",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2c9732fa57118e1d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune": {
     "hash": "a59cd83afc898571",
     "lastmod": "2026-10-11T03:41:48.099Z"
   },
   "/fortune/2027": {
-    "hash": "24508d34dc4eb310",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8b2a9b80f0908b45",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/dog": {
-    "hash": "fe09f668ca79dc7c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "088fac90400bd91d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/dragon": {
-    "hash": "f707d9decea343a4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "abf5981ebc8c566d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/goat": {
-    "hash": "769120d8e49a70cf",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e88cb0764d11745e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/horse": {
-    "hash": "6c2a730b181946b4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e40ed095b098c4db",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/monkey": {
-    "hash": "09091422f66d6f6d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "7db25b4aa99049a4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/ox": {
-    "hash": "4cca61f6c5c4455d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "47663b2ea743341a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/pig": {
-    "hash": "7e2252e52eb7b06a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "6d3f3bd03896e40e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/rabbit": {
-    "hash": "7497f87da4ffc446",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "1dd913d8eb2b97d0",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/rat": {
-    "hash": "21d437bb10496ca1",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e0315441693f9177",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/rooster": {
-    "hash": "2688eebe150de879",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "ee31f4403b58c0c5",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/snake": {
-    "hash": "60d3d19c95fbe233",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "bb4791d3dad623dc",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/fortune/2027/tiger": {
-    "hash": "60017dfe074e23e1",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5474a87fb48ab27a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
+  },
+  "/fortune/2027/zodiac": {
+    "hash": "d9fc001946bc3d6c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
+  },
+  "/fortune/2027/zodiac/aquarius": {
+    "hash": "ece1f920b0183473",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/aries": {
+    "hash": "a405fb1f3d647c9f",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/cancer": {
+    "hash": "d5a6b99eb62bd72f",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/capricorn": {
+    "hash": "1df0509f8652b4fd",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/gemini": {
+    "hash": "cc8d2661e70d1a79",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/leo": {
+    "hash": "6415749b979b1881",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/libra": {
+    "hash": "8f9e329da6cc0ada",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/pisces": {
+    "hash": "b48f8438324e2331",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/sagittarius": {
+    "hash": "d2f2aac639c7df0d",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/scorpio": {
+    "hash": "a850f54a0ebf0015",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/taurus": {
+    "hash": "a41460c9c0da8ff8",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/fortune/2027/zodiac/virgo": {
+    "hash": "d6fb15a46aa4477a",
+    "lastmod": "2026-12-04T13:19:06.304Z"
   },
   "/gift": {
-    "hash": "5954fbce486ce46c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "fe6a86a641b114b4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/enfj": {
-    "hash": "1ea8e1bebbc50715",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "be0910a81f3c823f",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/enfp": {
-    "hash": "56394c789c8b4134",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "76484c008d0f7826",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/entj": {
-    "hash": "fb2a25f9cd1055cc",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "9ca24222c5be63e1",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/entp": {
-    "hash": "46ed816a9fe0b2e4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a55a471be9f9374a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/esfj": {
-    "hash": "5c32e78d3efabcab",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "1e07598ca05b457e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/esfp": {
-    "hash": "a584f1519231f2a9",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d1ceb091927b1454",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/estj": {
-    "hash": "7aadbf1533711515",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5138ff33b1b7efdd",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/estp": {
-    "hash": "9d5c81e522354216",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5476c04380474e2f",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/infj": {
-    "hash": "dae6b2a4249bcaca",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8efe382a7430c73a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/infp": {
-    "hash": "d8fbf4dfd7122160",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "05a1018330c6708a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/intj": {
-    "hash": "5fa5330948df9ea4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "9b0177af0d605fcc",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/intp": {
-    "hash": "ad8d415b2cb0f45f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8e51a1e122a81437",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/isfj": {
-    "hash": "212538ed60d81b16",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "111ebab792e176dc",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/isfp": {
-    "hash": "07d8b054d652f6ba",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "eb81fa66b5cb5965",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/istj": {
-    "hash": "60566af03fc15d90",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "09ac032da6beadea",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/gift/istp": {
-    "hash": "83dbcea665063f88",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "edb619fc13b0bdfb",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti": {
-    "hash": "01d00e77e3c2ce90",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a1d713552c360296",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/enfj": {
-    "hash": "ad6d4a3e6c570a09",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "129f37d41678095e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/enfp": {
-    "hash": "e15eebe8b6a6a5fa",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "68ae5ff991889832",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/entj": {
-    "hash": "16ed3fd84c7177b5",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "6697e554ac51c7c4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/entp": {
-    "hash": "dd0013914e5ac8e4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f3d2f2b22c194ed6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/esfj": {
-    "hash": "3ac01d9ac4e81f66",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2d0435c3aa37c46e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/esfp": {
-    "hash": "ddbb1c1208d81aa1",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b1b67cf18ebdb3c5",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/estj": {
-    "hash": "b6870e7de7dbbc97",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "34f26f6933234c6d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/estp": {
-    "hash": "7b14b38d26f02737",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "705d56febe7516a4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/infj": {
-    "hash": "4f80a527823f661f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "da44710a8a31a4b4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/infp": {
-    "hash": "130e42820adcffa3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "36b61baec3cf96e1",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/intj": {
-    "hash": "a2f32240aa800f54",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e288b216c447c148",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/intp": {
-    "hash": "bab936a2bf2e7fa9",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "784a3b5f0a7f2d25",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/isfj": {
-    "hash": "9ef7f07be8f5ca1e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8e6426e120f8959d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/isfp": {
-    "hash": "49f174115e850b74",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "3c881f6de3db0ee6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/istj": {
-    "hash": "a5a12034d7b631d0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "04a51f5175f35fa6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/mbti/istp": {
-    "hash": "1f6b5ca7b38bc68c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "7c0b11275ca969da",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/name": {
-    "hash": "5b29c398c17f3a63",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "520a979bbe5348b6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-enfj": {
-    "hash": "5bfa5b2234760be5",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "4361503d25127937",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-enfp": {
-    "hash": "8869acccf6323c2b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "4ffedef28e931311",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-entj": {
-    "hash": "66c0e907f042c18a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5afa49e9c04ff249",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-entp": {
-    "hash": "3a07f83c9df97a35",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "4a3f6104a9a996a9",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-esfj": {
-    "hash": "9ee9b42b4f0c64bc",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "3b9bdc85d63328c0",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-esfp": {
-    "hash": "0fd4f613797b339a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "95e7626ae97a047d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-estj": {
-    "hash": "5bc9916ef98e4022",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8edbf84f9ece8732",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-estp": {
-    "hash": "4054176034ee23f7",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "edfece9951205048",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-infj": {
-    "hash": "417982c50e969018",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "841d5e5763a7b390",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-infp": {
-    "hash": "28d003ec6658b169",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "915ae00a69e34552",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-intj": {
-    "hash": "2f8345d762549b67",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "6583701ec39376ba",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-intp": {
-    "hash": "2e7c62bece4512df",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "19c6f6d0fdbaa1e2",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-isfj": {
-    "hash": "aea5522d658f0270",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "99731615007c25f4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-isfp": {
-    "hash": "1ac07de03ad5443a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "9cc42d1895656209",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-istj": {
-    "hash": "58e3f3c552c0893b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "9297de23410e8ae7",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfj-istp": {
-    "hash": "8f4c9ec20d6cee87",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "313f9fd5b4fd2e69",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-enfp": {
-    "hash": "8d37062e49fa1513",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2c7114d87262aac4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-entj": {
-    "hash": "8d40ac753f7456d1",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f342600c0997d4c2",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-entp": {
-    "hash": "2558438beb632556",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b8308b611bb20cdc",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-esfj": {
-    "hash": "14632a1ff3559478",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d281058d4d946c25",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-esfp": {
-    "hash": "84bae57d8b7f8e1e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "cdc7c1fdcda4d902",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-estj": {
-    "hash": "af8da2b7c4767e25",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "497018a4e2673d79",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-estp": {
-    "hash": "efbdc55988ede64f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "90555a2dc489cdbc",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-infj": {
-    "hash": "d3072a2a7090ceb7",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "055d7e380f3ec127",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-infp": {
-    "hash": "455497b9377e9cf8",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "0912b1b5405c35c5",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-intj": {
-    "hash": "a21a8e5ece5adbc9",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "30e4a9281bc63a6a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-intp": {
-    "hash": "d5305023b6b31b7e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "412078e4401d7b85",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-isfj": {
-    "hash": "310d7d53cf61bdbb",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "92c4be5299e703eb",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-isfp": {
-    "hash": "ecc42d9b4e8e0dff",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d2c5038fa2968602",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-istj": {
-    "hash": "c173160d390cd46b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "27e85a0663a50ac5",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/enfp-istp": {
-    "hash": "b0deec4c07e4eb8e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "73f8aeedb85ed249",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-entj": {
-    "hash": "1e97bd3be62902e7",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "eaf9065e7f3c4a84",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-entp": {
-    "hash": "46d5fddda9c9d9ba",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "fd83512c98dafe04",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-esfj": {
-    "hash": "02e7beee4e344701",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "377aedd2b442a6f0",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-esfp": {
-    "hash": "a163910bc9579855",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "7e3c3541d7ba0e28",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-estj": {
-    "hash": "201c221ff6091449",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "9fe90312e24b2474",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-estp": {
-    "hash": "4caa190e275ed2b5",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c5c0b4199a8b2392",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-infj": {
-    "hash": "339124b7e9e881b1",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "1893a4bc360db9da",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-infp": {
-    "hash": "e1908b801c77f419",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c14bc868e02e2a28",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-intj": {
-    "hash": "dc2844e3ed6e333e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "0b7febb5901eb279",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-intp": {
-    "hash": "ce02fa397ff5bf2e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d8e67e05ddb82e2b",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-isfj": {
-    "hash": "f8d5cebff74dee20",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a25e36245de8e1ce",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-isfp": {
-    "hash": "6bae484ecebed538",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a4634a6dbf2dd2a2",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-istj": {
-    "hash": "e8fd0b2832622deb",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "eb4e3a9cbc3c3d74",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entj-istp": {
-    "hash": "c28139a7eafc91af",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5d055a63af630240",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-entp": {
-    "hash": "5ce9952ad3b73ee0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "50fd707edba1585f",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-esfj": {
-    "hash": "8e2e108df6321c07",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2af0068666f5051e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-esfp": {
-    "hash": "9ae39603c9cba79b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "6f688a01fb1792aa",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-estj": {
-    "hash": "912ccb6263c92ae2",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "6a301c3df6fe94fc",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-estp": {
-    "hash": "22ae507e3260db3f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b42fd21c64c906b1",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-infj": {
-    "hash": "7a39f99b7bae69c3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "3a66641bc6b8e97a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-infp": {
-    "hash": "e7a24ce4ecc15ebd",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5813aad48b72d6e2",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-intj": {
-    "hash": "4c02f6a10e435923",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "4c8358ed116e881c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-intp": {
-    "hash": "b3a58546260e1b13",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5362b5d961e61e89",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-isfj": {
-    "hash": "a09ec62d9f9c17fc",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "dfd8ae648d6b3d6b",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-isfp": {
-    "hash": "800259a3e0e2967f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "34948bfddf373ea1",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-istj": {
-    "hash": "4a25e861f940ebc3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5d335212aa0b0361",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/entp-istp": {
-    "hash": "5fef3981b3bd8b30",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "53d885e4c3359828",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-esfj": {
-    "hash": "1fb86586115de756",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "cb6ae6d01e0cf923",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-esfp": {
-    "hash": "69602705c1eb365d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "46ca41e38e1bf018",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-estj": {
-    "hash": "22c0ac51438634e5",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c31124b6488db4d7",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-estp": {
-    "hash": "fc6ab335a685b1d0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "9355cd5426c93139",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-infj": {
-    "hash": "f1941050f3ebdc14",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "cf5f29dde149a0ff",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-infp": {
-    "hash": "c19d74062ef4ead7",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "4bb9c90f0b65dff2",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-intj": {
-    "hash": "802a7e33ced612a9",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f1fdac0bbf7d7237",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-intp": {
-    "hash": "d5ca023b5b58c457",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "caa0d9e2d43a15ae",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-isfj": {
-    "hash": "a5b1f6f3026e2593",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f073a534e11f56ba",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-isfp": {
-    "hash": "3db382c34d40450d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "6ee9caca837df9e3",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-istj": {
-    "hash": "0f26ba8b9d9af17e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "41b6621f3f861247",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfj-istp": {
-    "hash": "6f66b231340d7ca0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e2ae95c0a93bfa58",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-esfp": {
-    "hash": "56565692fe3f4127",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "afcf76ed87dbb174",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-estj": {
-    "hash": "70d7d6e4b4b59063",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "892481c25bc94ff8",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-estp": {
-    "hash": "6a22907587c5849e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c3ff7921c78cde99",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-infj": {
-    "hash": "e0fc7881e62d8d5c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "aaec47c1bb5a7052",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-infp": {
-    "hash": "07bd5c07329fc0d5",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "15a7f4285146516a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-intj": {
-    "hash": "992bc2a8b35f999b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "38e3e092b08ed29f",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-intp": {
-    "hash": "9d7a0bfa2d6f0054",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "262ab26ccd6e3c40",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-isfj": {
-    "hash": "5c8bf10557334c57",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "00bf25bd7be583f0",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-isfp": {
-    "hash": "b117144cb6b232e0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "6f339ff856d2a48d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-istj": {
-    "hash": "b409dcd6b01f1e69",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2b45a890e13f2412",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/esfp-istp": {
-    "hash": "a68508f22cb069f5",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "74f0660d13bc9661",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estj-estj": {
-    "hash": "b4ee6aa8630f9be8",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "085f7c401be33cd1",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estj-estp": {
-    "hash": "4dbd062a522e5616",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "eb91d25e04a9bf96",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estj-infj": {
-    "hash": "ffe4b8dda481950c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "3efe8e4fafa3b781",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estj-infp": {
-    "hash": "e3286849406967c8",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "70784977c7db2508",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estj-intj": {
-    "hash": "04ec21f0cf41fdba",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "06f8b63c614f54d5",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estj-intp": {
-    "hash": "1527f04f8816afbf",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "72136103201dd183",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estj-isfj": {
-    "hash": "8d166f4858c60683",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a27318b8b4ae4569",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estj-isfp": {
-    "hash": "9e3195bfeaa7ef6d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "15377ee65f43bed1",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estj-istj": {
-    "hash": "bc0acc34b5db403e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "337f3cc32a7c0975",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estj-istp": {
-    "hash": "83e127dc8fb88fc0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a8902a4abe945c28",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estp-estp": {
-    "hash": "d29c3ceb4686d58c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a52364529b63a06c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estp-infj": {
-    "hash": "9c6a74dd02f028dc",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "84e41557e6f169e5",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estp-infp": {
-    "hash": "9fc90ec0d51bf17b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8b6c2ab77c018484",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estp-intj": {
-    "hash": "276635aec6c99224",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "75a9f31c50c47f26",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estp-intp": {
-    "hash": "f9ccb8b244926684",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "703f439097f4c065",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estp-isfj": {
-    "hash": "6a7ed60ee924ce0a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2cff2e720452034a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estp-isfp": {
-    "hash": "3c2ae4797f63038b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "56f0023156819279",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estp-istj": {
-    "hash": "a285dc989c55df2a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5a2d6103d1a3f1b9",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/estp-istp": {
-    "hash": "49d95b796a5c9107",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d7475f7951b851d6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infj-infj": {
-    "hash": "261785ce4dccc413",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "ed44a79735e7023c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infj-infp": {
-    "hash": "cbaa5413bf06f547",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "98ddc7f998a278cf",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infj-intj": {
-    "hash": "4d5127be9102ba81",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "26ded868c49d730a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infj-intp": {
-    "hash": "7468c71c3a19e8d3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2c6577e1bdea60fe",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infj-isfj": {
-    "hash": "d5ab73ec353ed7ba",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b4087a8dc1a64b90",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infj-isfp": {
-    "hash": "de18aee17b218200",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b40318e9bcb78c42",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infj-istj": {
-    "hash": "a5234a12b602ca51",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "78801a55bc224f2a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infj-istp": {
-    "hash": "73a5cdb709f949c6",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "4ae881ebd7205f99",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infp-infp": {
-    "hash": "9abed99e99481bf1",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d5324c5d664dc091",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infp-intj": {
-    "hash": "bf364a088f110199",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "1744fb373fa9a5ae",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infp-intp": {
-    "hash": "e02804be391afeca",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "299134a02f5522e1",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infp-isfj": {
-    "hash": "704562027f10b000",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "1f2973160e7fd5e6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infp-isfp": {
-    "hash": "d52d14fcaefa6fcb",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "12abecc2712ff418",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infp-istj": {
-    "hash": "3510f4aabfa17a61",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "0780f10eb8564335",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/infp-istp": {
-    "hash": "350d048287c3f73f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c1a0130ae25250e9",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intj-intj": {
-    "hash": "6fd2109d89cc29ae",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "47c921b3e29b4c46",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intj-intp": {
-    "hash": "b6608c90315d7efe",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a2e2de725d85c256",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intj-isfj": {
-    "hash": "68e48d892d1eeace",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "629689352dc14e25",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intj-isfp": {
-    "hash": "d34b3571d5febeb3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "9d33ec55d1cb2e8a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intj-istj": {
-    "hash": "481516b3c5d6dfd1",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "298ac5ca4c4944f8",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intj-istp": {
-    "hash": "d7da27791a0ec602",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "11a215e97c0a7b35",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intp-intp": {
-    "hash": "7dab8ac8cab8003a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5b57883a9a2e400b",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intp-isfj": {
-    "hash": "22158411197f4348",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "07a75b1b3e40b55c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intp-isfp": {
-    "hash": "462e73c6dcac3f44",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "4ecb1ce8a18b92a4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intp-istj": {
-    "hash": "716478412b490b50",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f73da9ddc1db2533",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/intp-istp": {
-    "hash": "576929b3d35ff984",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "cbd51c7b9cf908d7",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/isfj-isfj": {
-    "hash": "40d1373c7be417df",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2eaaecc5ef7b72a9",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/isfj-isfp": {
-    "hash": "0a1c6c7bb784d569",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "0aa9a3a8a6cfa7c6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/isfj-istj": {
-    "hash": "56f9da4c91f3100d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "67336485f3b16baf",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/isfj-istp": {
-    "hash": "26eae7fa1e4bfd30",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "cf8120c7ef01672f",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/isfp-isfp": {
-    "hash": "3e9074fdf819fcb6",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "cce1ee457ca3971d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/isfp-istj": {
-    "hash": "fccb4c1eea561e07",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "4e872061ef27077d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/isfp-istp": {
-    "hash": "1a00fc09c333cc1a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "0945e5233bba41f9",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/istj-istj": {
-    "hash": "3129e291ec0ad11d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d354993b44c53474",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/istj-istp": {
-    "hash": "b150ed09f23cfe7b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "0ac74316d9d76a7c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/pair/istp-istp": {
-    "hash": "d3bfa91896fc4aaf",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "495cafeda1ca8666",
+    "lastmod": "2026-12-04T12:22:46.124Z"
+  },
+  "/saju": {
+    "hash": "f7ebe94daa8f5a27",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/saju/2027/byeong": {
+    "hash": "c40629b192b32ab1",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/saju/2027/eul": {
+    "hash": "6a9c4f3c866709ff",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/saju/2027/gap": {
+    "hash": "2b02783f5f8333a4",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/saju/2027/gi": {
+    "hash": "0f3bc0e1d5ac5ce7",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/saju/2027/gye": {
+    "hash": "fcf9a18949d5cc66",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/saju/2027/gyeong": {
+    "hash": "b37ce483f7b529a4",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/saju/2027/im": {
+    "hash": "101f1827a50e05c8",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/saju/2027/jeong": {
+    "hash": "edfa0a7d464726e2",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/saju/2027/mu": {
+    "hash": "040e1bb483f0374b",
+    "lastmod": "2026-12-04T13:19:06.304Z"
+  },
+  "/saju/2027/sin": {
+    "hash": "dbbf43c1b08c62ba",
+    "lastmod": "2026-12-04T13:19:06.304Z"
   },
   "/tti": {
-    "hash": "e41decdf16ec8c45",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d5e21231b1f57af0",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dog": {
-    "hash": "9d77694abfb9553e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2575386a35a2d4b2",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dog/dog": {
-    "hash": "d5caaff36b7bcd4b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "99af870f34f7be44",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dog/pig": {
-    "hash": "87b0067bc4756037",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "86eaf7dd4becf795",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dragon": {
-    "hash": "30cfd5b1677e3a0e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "3c279fb3d0d551fe",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dragon/dog": {
-    "hash": "85602dc782ddaa7a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "ea289407cb738638",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dragon/dragon": {
-    "hash": "7191429c4752f594",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "7e83080d05ae18bb",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dragon/goat": {
-    "hash": "7f63e9072c69a733",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "80edb8874a935b27",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dragon/horse": {
-    "hash": "5882f9427e8e398f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "0c4fb143f4bec944",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dragon/monkey": {
-    "hash": "32cdfe8c5fc90b16",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "ada4d4945977e495",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dragon/pig": {
-    "hash": "b968c7576b3cd4b6",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "728da36a6b7623ec",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dragon/rooster": {
-    "hash": "68acea23b0271709",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "41450416fb696a5d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/dragon/snake": {
-    "hash": "4fe21e80cb65f92f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "35924648ee9bd574",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/goat": {
-    "hash": "a179a06e31d18a5d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "41a22f3f41a431d9",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/goat/dog": {
-    "hash": "08fad06c2e726648",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8db6005db9801585",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/goat/goat": {
-    "hash": "9b8ca4449a25520b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c290454d6448585e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/goat/monkey": {
-    "hash": "78e95b922edd4504",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "634ad35cbba9adc3",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/goat/pig": {
-    "hash": "84a4bd73dbc60938",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b1143a154a3d31fa",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/goat/rooster": {
-    "hash": "2b7f99b7ef98dc89",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "11c1a5fc03c2e04a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/horse": {
-    "hash": "f62d4e12f4a0c498",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a6e75a62aa77a528",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/horse/dog": {
-    "hash": "0f6a116c07d11d48",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "509d916c6ce87e78",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/horse/goat": {
-    "hash": "dab8fc16ee214c6c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "580fd29b36398f97",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/horse/horse": {
-    "hash": "873b2893f6cf90b8",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2f8714c3c2caeea6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/horse/monkey": {
-    "hash": "e6793b821a1debc6",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f4b82796f9970bfd",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/horse/pig": {
-    "hash": "17a4b3c58319b291",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "97c70b3343da1633",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/horse/rooster": {
-    "hash": "a3f997ab146fc62e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "661d2ca5e78b106d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/monkey": {
-    "hash": "b8efa98f57419a1e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e24ba5114b3896ef",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/monkey/dog": {
-    "hash": "0c61623420c497b5",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "ab09a0b54fe2e85c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/monkey/monkey": {
-    "hash": "22beb3d0a829d7c7",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5130fb5815a3d510",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/monkey/pig": {
-    "hash": "54bf7742c095f3d9",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "1224976f7e82c6db",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/monkey/rooster": {
-    "hash": "cf579eec704c73a0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d050cf0c147adc21",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox": {
-    "hash": "ea1027b69c18d076",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f35fce9ba80cbf35",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/dog": {
-    "hash": "874ac334e7b7fd6a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "998814047274de1c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/dragon": {
-    "hash": "76713f35862be74a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f476d29abccd6032",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/goat": {
-    "hash": "6a0e6768b33a30b8",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "968b49e0c0cbf599",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/horse": {
-    "hash": "e24d81c214719fb3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c158ae77ad339e10",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/monkey": {
-    "hash": "263831494226b1cc",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8b62d12b4d4361fe",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/ox": {
-    "hash": "4f371b3282c7ea73",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "86ba0a8660ac8c79",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/pig": {
-    "hash": "f488a7d1d4290c88",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "0149efb472c44259",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/rabbit": {
-    "hash": "78123a8bdf4adf8a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "091a5847f671cda3",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/rooster": {
-    "hash": "fd7b27e0fed6e311",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8bac689b79258198",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/snake": {
-    "hash": "69180867ebd6166f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "67d777898139835f",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/ox/tiger": {
-    "hash": "716274b3b5268a41",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b96c4cb9a8620c4d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/pig": {
-    "hash": "a7373ec68fbe3ec4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8bfe5cb8e1653936",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/pig/pig": {
-    "hash": "27aded58f822639d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "ac4acafec2d94d1b",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rabbit": {
-    "hash": "78fb4ef7bd59840c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "485e546da1fdd0b5",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rabbit/dog": {
-    "hash": "3b25e088441d0e90",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c3cf564f95511305",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rabbit/dragon": {
-    "hash": "b0798cd919a492b0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b0e59ffeb8e2a8f7",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rabbit/goat": {
-    "hash": "0d7808669c577182",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b4131cfb21bad512",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rabbit/horse": {
-    "hash": "8819979542c9ac39",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b2b9cc9267107bde",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rabbit/monkey": {
-    "hash": "15a87f1685915d42",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "55b757535c5e0407",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rabbit/pig": {
-    "hash": "09504b2e582744e4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "36bba24295751e91",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rabbit/rabbit": {
-    "hash": "45673be66838b52c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "64784df5168e0fd6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rabbit/rooster": {
-    "hash": "3ee7ff09d1a0787f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8cf03688f5ba10ba",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rabbit/snake": {
-    "hash": "6121fb45dd151d9f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "89e91455654186dc",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat": {
-    "hash": "9b210f2a842d8ed8",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c13f3b24071a1223",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/dog": {
-    "hash": "e06c74e737114864",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "cf5abbf8b9780712",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/dragon": {
-    "hash": "08e4777a94e0c399",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "aa5cfd5074a2d754",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/goat": {
-    "hash": "7e870a56292a204b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e117623585b528db",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/horse": {
-    "hash": "8cdafef3b4fd2bb9",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "baa57fca73082fe6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/monkey": {
-    "hash": "db12f86dfbb2cc51",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "75c2bfe7cd335ada",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/ox": {
-    "hash": "0a3c89c5264eec4f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8a0d1cdabc34691e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/pig": {
-    "hash": "339f5b10a0f5dfe0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "adb6b0baaf1c9eaf",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/rabbit": {
-    "hash": "00a7546dc837dd72",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "92e8b30f5f403381",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/rat": {
-    "hash": "65697866dedb28fe",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d9f07202275f48c8",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/rooster": {
-    "hash": "704f1607da3dc5e8",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "30b2007c8547c7df",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/snake": {
-    "hash": "6448ae3cae565c85",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "fb21330f9d5fcf1c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rat/tiger": {
-    "hash": "8394ecace0309e57",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "031f79ec0e0b238c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rooster": {
-    "hash": "30076e81a888dddb",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "27250401a657250a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rooster/dog": {
-    "hash": "86b8eed4ce7849b0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "13a754b66e4aadf2",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rooster/pig": {
-    "hash": "23b23a4e3e5f2df7",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "67c347cdd691787d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/rooster/rooster": {
-    "hash": "08a4446405d47b40",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a5f0097e0b282964",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/snake": {
-    "hash": "7864b18fc30425c4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "406be97c4ff05c70",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/snake/dog": {
-    "hash": "cd744532681029d3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "4df9617e1fadd786",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/snake/goat": {
-    "hash": "13a3efb92fc9b88c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "20dc8888c94c19ef",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/snake/horse": {
-    "hash": "146f018146501417",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "7c9a988245bc35cd",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/snake/monkey": {
-    "hash": "d31be487d5481bba",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "861fa088f397b3ac",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/snake/pig": {
-    "hash": "ce30c1737e96f59c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "456c14a73f10870d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/snake/rooster": {
-    "hash": "826b3610531ebed9",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f41c60cb21bcf999",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/snake/snake": {
-    "hash": "edb9e53bef007405",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "0a2acc6221bb3c51",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger": {
-    "hash": "ca888fc6709e4f33",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2b3be5b68b59f09c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger/dog": {
-    "hash": "bbd5096ec8cda2ec",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8fee2d98b7149592",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger/dragon": {
-    "hash": "5d3220b0048b9b1b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "6333eddc5dd860df",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger/goat": {
-    "hash": "34f716c21b44ac2d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "7e6d8fc28c72565d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger/horse": {
-    "hash": "e8519b80b599f317",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f51b94d613eb041e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger/monkey": {
-    "hash": "fc009d4c441cfbc5",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "57276036372618d8",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger/pig": {
-    "hash": "e80c9b592914d64e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b117b21a93eef39a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger/rabbit": {
-    "hash": "e02e7a029b0f7bd8",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "65e9516ad3f8e277",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger/rooster": {
-    "hash": "2501c8794363a774",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "aa4f436893b65633",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger/snake": {
-    "hash": "2bc3d33af1e8fd27",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c190ba187a249cd4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/tti/tiger/tiger": {
-    "hash": "a1be86bd9801e1e3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "7aabd6b127728c14",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac": {
-    "hash": "c316b7cf886e8fad",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2cae49f1fcf70b74",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aquarius": {
-    "hash": "de4da1e7e3324a7e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2a218f7d7d388fd4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aquarius/aquarius": {
-    "hash": "f24e4ec07d4e1a2a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2b69b82405e8ab65",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aquarius/pisces": {
-    "hash": "b4689585569ddf29",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5144d96715753f2b",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries": {
-    "hash": "89113a055c39dbc3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "82a7fe36f179eb7b",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/aquarius": {
-    "hash": "42fee0a4f8a72817",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "7cb1d9bd16d53e3b",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/aries": {
-    "hash": "e26e990f57bec6ae",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e8f391c23cd51076",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/cancer": {
-    "hash": "d8c457bc79e5f2e7",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "efd692b370b3bb4e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/capricorn": {
-    "hash": "a6370462c25020f1",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "0ea329e6c8d22261",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/gemini": {
-    "hash": "6b02f52f03d0fa70",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f04593b898e78629",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/leo": {
-    "hash": "c4bee0321de5eaa9",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "fc07b1629210f673",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/libra": {
-    "hash": "d55d38e212b91207",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "028a20f8fe3e328b",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/pisces": {
-    "hash": "c894cf47af34e29d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "08f2e5a40b0c87b4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/sagittarius": {
-    "hash": "1e1379139da34365",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "246be02c1311bd9a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/scorpio": {
-    "hash": "c31cf2ea63c92355",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "3e1a00cea20d5436",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/taurus": {
-    "hash": "0dd036d19b66dd36",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d964d081f6f5e528",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/aries/virgo": {
-    "hash": "6da1e99a662935d0",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "abc3a813901740f7",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/cancer": {
-    "hash": "cb694ccb806a09d3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "ab0a901452236fb7",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/cancer/aquarius": {
-    "hash": "b0e54ded37339e33",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "2874f53c373f2f06",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/cancer/cancer": {
-    "hash": "4dc6a60ee5d3c158",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c61f3629d002c74c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/cancer/capricorn": {
-    "hash": "6558a659171363f8",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "9e8399003519cfc4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/cancer/leo": {
-    "hash": "15783dc9c7eaeb34",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c6b870dd8713f00a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/cancer/libra": {
-    "hash": "29680698b22aada5",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "23a0b1aa3079363e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/cancer/pisces": {
-    "hash": "8d2aa752f3eb5ecf",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c69e53b2fd18bd38",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/cancer/sagittarius": {
-    "hash": "64a0a55f6cf2454f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "aff80cd064e698e6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/cancer/scorpio": {
-    "hash": "fe69473133bb6e2c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "05f2c9e2d87314f5",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/cancer/virgo": {
-    "hash": "c8f8880e769ee17f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "1e0120cd6d9f4e04",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/capricorn": {
-    "hash": "056a265d0e2c1da6",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8aed56da824cac27",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/capricorn/aquarius": {
-    "hash": "26b7de05c24fd6d6",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "cf32957d606bc3a0",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/capricorn/capricorn": {
-    "hash": "d20738dc7465c26a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "1b85157f1711d84a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/capricorn/pisces": {
-    "hash": "20725cf820aacb79",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "dc7ff381e23d90a8",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini": {
-    "hash": "df126ac39b565a2e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "646b0f5be696e831",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini/aquarius": {
-    "hash": "fb997c050c623dbc",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8bdfd75f351de23a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini/cancer": {
-    "hash": "614633aa544c199c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "6cfc63c6ae1b639e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini/capricorn": {
-    "hash": "3809d05590a3ac1d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "1dbfab494bc979fc",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini/gemini": {
-    "hash": "be68476f2ede673a",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f1a73da0618da7d9",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini/leo": {
-    "hash": "0f354b0e8b742e6d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "dcd861fe92c84ab6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini/libra": {
-    "hash": "6aef8f36536ad55d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c19e9f1f679344ac",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini/pisces": {
-    "hash": "5cf28d900052c7ae",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "78611c1dc6b52966",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini/sagittarius": {
-    "hash": "3789955e5ce54994",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "501a6f4c92e9fedb",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini/scorpio": {
-    "hash": "7f418b176f2683ae",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "730424d7a4dfd241",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/gemini/virgo": {
-    "hash": "3552a7ff038ff02b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d98b963424e024d1",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/leo": {
-    "hash": "b0d249fd00960530",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "1ecdf957170bc9fc",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/leo/aquarius": {
-    "hash": "55be10840f52d581",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e01073379d1b60cb",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/leo/capricorn": {
-    "hash": "8407757fd20ad3f4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "508925446489e9bb",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/leo/leo": {
-    "hash": "0dcfdb45e29cee83",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "135abf69dba1a484",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/leo/libra": {
-    "hash": "550b7caeadfad63f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c5cad536a5b360a4",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/leo/pisces": {
-    "hash": "b4ce90e1d9cc1e17",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "ad7c8d9708101798",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/leo/sagittarius": {
-    "hash": "12681fc4cd1d4fa6",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "eb546f82b5351acb",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/leo/scorpio": {
-    "hash": "11775e8ae20b57a4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "20431ef3fa1939f0",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/leo/virgo": {
-    "hash": "382b451ee07258b7",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e0f4cfd0b42b460b",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/libra": {
-    "hash": "6e58883af23f57d2",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c16fb0a7ac331982",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/libra/aquarius": {
-    "hash": "e664953e7d752174",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d6ad787c3965b973",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/libra/capricorn": {
-    "hash": "8967d6eb72f1d895",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b7a45c8c34d34582",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/libra/libra": {
-    "hash": "e07264e79fd4e103",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "17108e88efbaaa05",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/libra/pisces": {
-    "hash": "986317aa759aa79f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "67e84922cfbf698c",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/libra/sagittarius": {
-    "hash": "d7c7c3c458c2b44f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "9c27b38b4b39d290",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/libra/scorpio": {
-    "hash": "c8458fec64eff25b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "939f46f13ee6e271",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/pisces": {
-    "hash": "5f70d499b655e29b",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d9b294925f1fcb0b",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/pisces/pisces": {
-    "hash": "9053d649354dfb3f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "45dca83af837a68e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/sagittarius": {
-    "hash": "13efdf5baad9550e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "f512ad9d0900d386",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/sagittarius/aquarius": {
-    "hash": "a700cda9ba719e70",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c284a2620354dd81",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/sagittarius/capricorn": {
-    "hash": "e9a330adc4b5666f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "e00a747f128745df",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/sagittarius/pisces": {
-    "hash": "e01e00badd8d77bf",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "ef8b2fabb9256c6f",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/sagittarius/sagittarius": {
-    "hash": "a477b631bfe5b025",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "68b5e15d04f14a96",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/scorpio": {
-    "hash": "bb5711fe4b1ae031",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "3197d890f9730634",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/scorpio/aquarius": {
-    "hash": "d1aea4a1b95cc1b4",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "efc2b21f8c140720",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/scorpio/capricorn": {
-    "hash": "a211b93350d4c067",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "3d4a6c4086ab4210",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/scorpio/pisces": {
-    "hash": "a34ece6230fa09cc",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c1e1d8591550417a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/scorpio/sagittarius": {
-    "hash": "bce2c2fd019264a3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d8477dd7555f334a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/scorpio/scorpio": {
-    "hash": "5a0648b687005933",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "fb134d1bfe23f56a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus": {
-    "hash": "d4064a2bcfc29405",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "80c8ba95425714da",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/aquarius": {
-    "hash": "430c2ef786b1d755",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a3efbb82d8a779fb",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/cancer": {
-    "hash": "ee72747cc16f94e3",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "5ae17a981ebc7dc5",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/capricorn": {
-    "hash": "daafff676fd84412",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "3b21cb8bc2866d82",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/gemini": {
-    "hash": "8531d53f6c4c0464",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "03bea8e3079e2b39",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/leo": {
-    "hash": "e638ccf2e90b5119",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "05a5cc87d3214ff7",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/libra": {
-    "hash": "14fd8ffff5bd3021",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "ea05766d4b78dfc9",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/pisces": {
-    "hash": "c7517ab0f05c3cb2",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "45f99e2d82139372",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/sagittarius": {
-    "hash": "49bda21e21123a63",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c4e61b75e798550e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/scorpio": {
-    "hash": "feb4553b990d097c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "92c82cf768910f5f",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/taurus": {
-    "hash": "cf1fd9a50a2a9043",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "591a2f736bd1acd8",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/taurus/virgo": {
-    "hash": "b9fd7d2b9abab63c",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "a972e55f3b435728",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/virgo": {
-    "hash": "83cd51a4dc9a8ca5",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "83098e17756fca4f",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/virgo/aquarius": {
-    "hash": "ace7e970761ded2f",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "8df6981caf753dee",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/virgo/capricorn": {
-    "hash": "6f3e87a4a5929ada",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "b6e6c63991d32677",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/virgo/libra": {
-    "hash": "5f192b5d8adffa71",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "3103c68018e02951",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/virgo/pisces": {
-    "hash": "5d34279a2302e56d",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "c794c54b0a97ebd6",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/virgo/sagittarius": {
-    "hash": "11f1ceae42f66a51",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "6b562ff6ac1e4f1e",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/virgo/scorpio": {
-    "hash": "60b7c224d41da7d2",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "d1515f9fb224981d",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   },
   "/zodiac/virgo/virgo": {
-    "hash": "fb4f55b4f6ad963e",
-    "lastmod": "2026-10-12T01:35:03.763Z"
+    "hash": "636a6b97ccbaa08a",
+    "lastmod": "2026-12-04T12:22:46.124Z"
   }
 }

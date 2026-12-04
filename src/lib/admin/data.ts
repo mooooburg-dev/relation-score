@@ -939,6 +939,7 @@ const TOOL_LABEL: Record<string, string> = {
   name: "💘 이름 궁합",
   birthday: "🎂 생일 궁합",
   anniversary: "💑 커플 기념일",
+  saju: "🧧 신년 사주",
 };
 
 /**

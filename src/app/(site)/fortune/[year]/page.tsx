@@ -19,6 +19,7 @@ import { TTI_INDEX_PATH, YEAR_MAX, ttiInfo, ttiName } from "@/lib/tti";
 import {
   FORTUNE_YEARS,
   SAMJAE_NOTE,
+  SEOLLAL,
   fortuneIndexPath,
   fortunePath,
   fortuneRanking,
@@ -27,6 +28,8 @@ import {
   yearLabel,
 } from "@/lib/fortune";
 import { getFortuneTtis } from "@/lib/fortune-content";
+import { SAJU_PATH, jeolTimes, kstTimeLabel } from "@/lib/saju";
+import { zodiacFortuneIndexPath, isZodiacFortuneYear } from "@/lib/zodiac-fortune";
 
 // 본문이 있는 해만 만든다. 없는 해는 404
 export const dynamicParams = false;
@@ -108,6 +111,10 @@ export default async function FortuneIndexPage({ params }: { params: Promise<Par
       a: samjae.length
         ? `${samjae.map((s) => `${ttiName(s.tti)}(${s.stage})`).join(", ")}야. 삼재는 민속 신앙이라 너무 마음 쓰기보다, 큰 결정을 한 번 더 점검하는 계기로 삼으면 충분해.`
         : `${year}년에는 삼재에 드는 띠가 없어.`,
+    },
+    {
+      q: `${year}년 입춘과 설날은 언제야?`,
+      a: `${year}년 입춘은 ${kstTimeLabel(jeolTimes(year)[0].ms)}${SEOLLAL[year] ? `, 설날은 ${SEOLLAL[year]}` : ""}이야. 사주(명리)는 입춘부터, 민속 띠는 설날부터 새해 띠로 봐서 그 사이에 태어난 아기는 기준에 따라 띠가 달라져.`,
     },
     {
       q: "띠별 운세 점수는 어떻게 계산해?",
@@ -209,6 +216,28 @@ export default async function FortuneIndexPage({ params }: { params: Promise<Par
         title="새해 선물·설 선물, 오늘 특가인지 보고 사자 🎁"
         description="골드박스 오늘의 특가와 역대 최저가 한눈에"
       />
+
+      <Card>
+        <SectionTitle>다른 방식으로 보는 {year} 신년운세</SectionTitle>
+        <div className="grid grid-cols-2 gap-2">
+          <Link href={SAJU_PATH} className="rounded-2xl bg-background p-3 text-center hover:text-primary">
+            <span className="block text-2xl" aria-hidden>
+              🧧
+            </span>
+            <span className="block text-sm font-extrabold">{year} 신년 사주</span>
+            <span className="block text-[11px] text-foreground/50">생년월일시 · 만세력 무료</span>
+          </Link>
+          {isZodiacFortuneYear(year) && (
+            <Link href={zodiacFortuneIndexPath(year)} className="rounded-2xl bg-background p-3 text-center hover:text-primary">
+              <span className="block text-2xl" aria-hidden>
+                🪐
+              </span>
+              <span className="block text-sm font-extrabold">{year} 별자리 운세</span>
+              <span className="block text-[11px] text-foreground/50">목성·토성으로 보는 한 해</span>
+            </Link>
+          )}
+        </div>
+      </Card>
 
       <Card>
         <SectionTitle>12띠 운세 바로가기</SectionTitle>

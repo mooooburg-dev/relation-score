@@ -29,6 +29,11 @@ export function fortunePath(year: number, t: Tti): string {
   return `/fortune/${year}/${t}`;
 }
 
+/** 그 해 한국 설날(음력 1월 1일) — 한국천문연구원 월력요항 기준. 해를 열 때 같이 넣는다 */
+export const SEOLLAL: Partial<Record<number, string>> = {
+  2027: "2월 7일(일)",
+};
+
 /** "정미년 · 붉은 양의 해" */
 export function yearLabel(year: number): { ganji: string; color: string; tti: Tti } {
   const y = yearInfo(year);

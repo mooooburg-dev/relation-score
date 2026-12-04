@@ -18,6 +18,7 @@ import { FamilyCard } from "@/components/family";
 import { TtiFactors, TtiGiftCard } from "@/components/tti";
 import { FortuneDisclaimer, FortuneGrid } from "@/components/fortune";
 import { todayTtiPath } from "@/lib/daily";
+import { SAJU_PATH } from "@/lib/saju";
 import { SITE_URL } from "@/lib/site";
 import { lastmodFor } from "@/lib/lastmod";
 import {
@@ -319,6 +320,13 @@ export default async function FortunePage({ params }: { params: Promise<Params> 
         className="block rounded-2xl border-2 border-primary py-3.5 text-center text-sm font-bold text-primary transition active:scale-[0.98]"
       >
         ☀️ {name} 오늘의 운세 보기 →
+      </Link>
+
+      <Link
+        href={SAJU_PATH}
+        className="block rounded-2xl border-2 border-primary py-3.5 text-center text-sm font-bold text-primary transition active:scale-[0.98]"
+      >
+        🧧 띠보다 자세하게, 생년월일시로 {year} 신년 사주 보기 →
       </Link>
 
       <Link

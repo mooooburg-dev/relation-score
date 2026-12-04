@@ -212,7 +212,8 @@ export function pickFamily({
     vertical === "birthday" ||
     vertical === "today" ||
     vertical === "event" ||
-    vertical === "anniversary"
+    vertical === "anniversary" ||
+    vertical === "saju"
   )
     return toPick(TTI[hash(seed) % TTI.length]);
   if (relation && isRelation(relation)) {
@@ -251,6 +252,7 @@ export type FamilyVertical =
   | "today"
   | "event"
   | "anniversary"
+  | "saju"
   | "gift"
   | "result"
   | "shared"
